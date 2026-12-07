@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 60" width="120" height="60" role="img" aria-label="NABL Accredited Laboratory">
+  <rect x="2" y="2" width="116" height="56" rx="10" fill="#F3F7FA" stroke="#1976B9" stroke-width="2"/>
+  <circle cx="28" cy="30" r="14" fill="#1976B9"/>
+  <path d="M23 30h10M28 25v10" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/>
+  <text x="50" y="36" font-family="Poppins, Arial, sans-serif" font-weight="700" font-size="18" fill="#102D50">NABL</text>
+</svg>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 60" width="120" height="60" role="img" aria-label="ANSI Standards">
+  <rect x="2" y="2" width="116" height="56" rx="10" fill="#F3F7FA" stroke="#102D50" stroke-width="2"/>
+  <rect x="16" y="18" width="24" height="24" rx="6" fill="#102D50"/>
+  <path d="M22 30h12" stroke="#35B8A0" stroke-width="3" stroke-linecap="round"/>
+  <text x="50" y="36" font-family="Poppins, Arial, sans-serif" font-weight="700" font-size="18" fill="#102D50">ANSI</text>
+</svg>

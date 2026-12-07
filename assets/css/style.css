@@ -1,0 +1,1622 @@
+/* ==========================================================================
+   Friends X-Ray Centre – Diagnostics & Imaging
+   Exact Emron-Inspired Healthcare UI Stylesheet
+   ========================================================================== */
+
+:root {
+  --fx-navy: #102D50;
+  --fx-navy-deep: #091E36;
+  --fx-blue: #1976B9;
+  --fx-teal: #0f5fd5;
+  --fx-teal-bright: #0f5fd5;
+  --fx-teal-dark: #0f5fd5;
+  --fx-white: #FFFFFF;
+  --fx-light: #F3F7FA;
+  --fx-light-card: #F6F9FC;
+  --fx-warm: #FBF8F3;
+  --fx-dark: #172B3A;
+  --fx-muted: #5A6B7C;
+  --fx-border: #E2EAF2;
+
+  --fx-font-heading: 'Raleway', sans-serif;
+  --fx-font-body: 'Poppins', sans-serif;
+
+  --fx-radius-sm: 10px;
+  --fx-radius-md: 16px;
+  --fx-radius-lg: 22px;
+  --fx-radius-pill: 50px;
+
+  --fx-shadow-sm: 0 6px 20px rgba(16, 45, 80, 0.05);
+  --fx-shadow-md: 0 14px 36px rgba(16, 45, 80, 0.08);
+  --fx-shadow-lg: 0 24px 54px rgba(16, 45, 80, 0.14);
+
+  --fx-transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  overflow-x: hidden;
+}
+
+body {
+  font-family: var(--fx-font-body);
+  color: var(--fx-dark);
+  background-color: var(--fx-white);
+  line-height: 1.65;
+  font-size: 15.5px;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--fx-font-heading);
+  color: var(--fx-navy);
+  font-weight: 800;
+  line-height: 1.22;
+  letter-spacing: -0.02em;
+}
+
+p {
+  color: var(--fx-muted);
+  margin-bottom: 1rem;
+}
+
+a {
+  color: var(--fx-teal);
+  text-decoration: none;
+  transition: var(--fx-transition);
+}
+
+a:hover {
+  color: var(--fx-navy);
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+.section-pad {
+  padding: 88px 0;
+}
+
+.bg-light-fx {
+  background-color: var(--fx-light);
+}
+
+/* Emron Eyebrow & Titles */
+.emron-eyebrow {
+  display: inline-block;
+  font-family: var(--fx-font-heading);
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--fx-teal);
+  margin-bottom: 10px;
+}
+
+.section-title {
+  font-size: clamp(1.8rem, 3vw, 2.55rem);
+  font-weight: 800;
+  color: var(--fx-navy);
+  margin-bottom: 14px;
+}
+
+.section-subtitle {
+  font-size: 1rem;
+  color: var(--fx-muted);
+  max-width: 620px;
+}
+
+/* Emron Pill Buttons */
+.btn-fx {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-family: var(--fx-font-heading);
+  font-weight: 600;
+  font-size: 1rem;
+  padding: 12px 26px;
+  border-radius: var(--fx-radius-pill);
+  border: 1.5px solid transparent;
+  transition: var(--fx-transition);
+  cursor: pointer;
+  min-height: 44px;
+}
+
+.btn-fx-teal {
+  background-color: var(--fx-teal);
+  color: var(--fx-white);
+  box-shadow: 0 8px 20px rgba(29, 155, 140, 0.25);
+}
+
+.btn-fx-teal:hover {
+  background-color: var(--fx-teal-dark);
+  color: var(--fx-white);
+  transform: translateY(-2px);
+}
+
+.btn-fx-primary {
+  background-color: var(--fx-blue);
+  color: var(--fx-white);
+}
+
+.btn-fx-primary:hover {
+  background-color: var(--fx-navy);
+  color: var(--fx-white);
+  transform: translateY(-2px);
+}
+
+.btn-fx-outline {
+  background-color: transparent;
+  color: var(--fx-navy);
+  border-color: var(--fx-navy);
+}
+
+.btn-fx-outline:hover {
+  background-color: var(--fx-navy);
+  color: var(--fx-white);
+}
+
+.btn-fx-white {
+  background-color: var(--fx-white);
+  color: var(--fx-navy);
+}
+
+.btn-fx-white:hover {
+  background-color: var(--fx-light);
+  color: var(--fx-navy);
+}
+
+/* ==========================================================================
+   Emron Header Overlay + Pill Nav + Sticky State
+   ========================================================================== */
+.top-bar {
+  background-color: var(--fx-navy);
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 0.82rem;
+  padding: 8px 0;
+}
+
+.top-bar a {
+  color: var(--fx-white);
+}
+
+.top-bar a:hover {
+  color: var(--fx-teal-bright);
+}
+
+.top-bar-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.top-bar-item i {
+  color: var(--fx-teal-bright);
+}
+
+header .header-logo{
+  width: 112px;
+}
+
+.site-header {
+  background-color: var(--fx-white);
+  border-bottom: 1px solid var(--fx-border);
+  transition: var(--fx-transition);
+  z-index: 1030;
+  position: relative;
+}
+
+.site-header.header-emron-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  background-color: transparent;
+  border-bottom-color: transparent;
+  padding-top: 10px;
+}
+
+.site-header.header-emron-overlay:not(.is-sticky) .navbar-brand-fx .header-logo {
+  filter: brightness(0) invert(1);
+}
+
+.site-header.header-emron-overlay:not(.is-sticky) .header-phone-link {
+  color: var(--fx-white);
+}
+
+.site-header.header-emron-overlay:not(.is-sticky) .emron-nav-pill {
+  background: rgba(255, 255, 255, 0.16);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  border-radius: var(--fx-radius-pill);
+    padding: 5px 7px;
+}
+
+.site-header.header-emron-overlay:not(.is-sticky) .navbar-nav .nav-link {
+  color: var(--fx-white);
+}
+
+.site-header.header-emron-overlay:not(.is-sticky) .navbar-nav .nav-link:hover,
+.site-header.header-emron-overlay:not(.is-sticky) .navbar-nav .nav-link.show {
+  background: rgba(255, 255, 255, 0.18);
+  color: var(--fx-white);
+}
+
+.site-header.header-emron-overlay:not(.is-sticky) .navbar-nav .nav-link.active {
+  background-color: var(--fx-white);
+  color: var(--fx-navy);
+  font-weight: 600;
+}
+
+.emron-mobile-toggle {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background-color: var(--fx-white);
+  color: var(--fx-navy);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: var(--fx-shadow-sm);
+}
+
+.mobile-plus-box {
+  width: 28px;
+  height: 24px;
+  border: 1px solid var(--fx-border);
+  border-radius: 4px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.95rem;
+  color: var(--fx-dark);
+}
+
+.site-header.is-sticky {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  background-color: var(--fx-white);
+  box-shadow: var(--fx-shadow-sm);
+  border-bottom: 1px solid var(--fx-border);
+  padding-top: 0;
+}
+
+.navbar-brand-fx {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 4px 0;
+  flex-shrink: 0;
+}
+
+.brand-icon-wrap {
+  width: 38px;
+  height: 38px;
+  border-radius: 10px;
+  background: linear-gradient(135deg, var(--fx-teal) 0%, var(--fx-blue) 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--fx-white);
+  flex-shrink: 0;
+}
+
+.brand-text-wrap {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.15;
+  white-space: nowrap;
+}
+
+.brand-title {
+  font-family: var(--fx-font-heading);
+  font-weight: 700;
+  font-size: 1.02rem;
+  color: var(--fx-navy);
+}
+
+.brand-subtitle {
+  font-size: 0.68rem;
+  font-weight: 600;
+  color: var(--fx-teal);
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.navbar-nav .nav-link {
+    font-family: var(--fx-font-heading);
+    font-weight: 600;
+    font-size: 16px;
+    color: var(--fx-dark);
+    padding: 5px 15px 4px !important;
+    border-radius: var(--fx-radius-pill);
+    white-space: nowrap;
+}
+
+.navbar-nav .nav-link:hover,
+.navbar-nav .nav-link.active,
+.navbar-nav .nav-link.show {
+  color: var(--fx-teal);
+  background-color: rgba(29, 155, 140, 0.08);
+}
+
+.navbar-nav .dropdown-menu {
+  border: 1px solid var(--fx-border);
+  border-radius: var(--fx-radius-md);
+  box-shadow: var(--fx-shadow-md);
+  padding: 8px;
+  min-width: 220px;
+  margin-top: 8px;
+}
+
+.navbar-nav .dropdown-item {
+  font-family: var(--fx-font-heading);
+  font-size: 0.86rem;
+  font-weight: 500;
+  color: var(--fx-dark);
+  border-radius: 8px;
+  padding: 8px 14px;
+}
+
+.navbar-nav .dropdown-item:hover,
+.navbar-nav .dropdown-item:focus {
+  background-color: rgba(29, 155, 140, 0.09);
+  color: var(--fx-teal);
+}
+
+.offcanvas-fx .offcanvas-header {
+  border-bottom: 1px solid var(--fx-border);
+  padding: 16px 20px;
+}
+
+@media (min-width: 1200px) {
+  .offcanvas-fx {
+    max-width: none;
+    width: auto;
+  }
+
+  .navbar-nav .dropdown:hover > .dropdown-menu {
+    display: block;
+    margin-top: 0;
+  }
+}
+
+.header-phone-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-weight: 600;
+    font-size: 1.1rem;
+  color: var(--fx-navy);
+  white-space: nowrap;
+}
+
+.site-header .btn-fx {
+  padding: 9px 18px;
+    font-size: 1rem;
+  min-height: 40px;
+  white-space: nowrap;
+}
+
+/* ==========================================================================
+   Emron Reference Hero Section (index.php)
+   ========================================================================== */
+
+.emron-ref-hero {
+  position: relative;
+  min-height: 680px;
+  display: flex;
+  align-items: center;
+  padding: 200px 0 90px;
+  background-color: var(--fx-navy-deep);
+  background-size: cover;
+  background-position: center;
+  overflow: hidden;
+}
+
+.emron-ref-hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, rgba(9, 28, 50, 0.78) 0%, rgba(16, 45, 80, 0.42) 55%, rgba(9, 28, 50, 0.65) 100%);
+  z-index: 1;
+}
+
+.emron-ref-hero .container {
+  position: relative;
+  z-index: 2;
+}
+
+.emron-hero-kicker {
+  display: inline-block;
+  font-family: var(--fx-font-heading);
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: rgba(255, 255, 255, 0.9);
+  margin-bottom: 12px;
+  letter-spacing: 0.03em;
+}
+
+.emron-ref-hero .emron-hero-title {
+  min-height: 2.35em;
+}
+
+.hero-typed-cursor {
+  display: inline-block;
+  width: 3px;
+  height: 0.92em;
+  background-color: var(--fx-teal-bright);
+  margin-left: 5px;
+  vertical-align: -0.06em;
+  animation: heroCursorBlink 1s ease-in-out infinite;
+}
+
+@keyframes heroCursorBlink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0; }
+}
+
+.emron-hero-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--fx-white);
+  font-family: var(--fx-font-heading);
+  font-weight: 600;
+  font-size: 0.92rem;
+  border-bottom: 1.5px solid rgba(255, 255, 255, 0.7);
+  padding-bottom: 3px;
+}
+
+.emron-hero-link:hover {
+  color: var(--fx-teal-bright);
+  border-bottom-color: var(--fx-teal-bright);
+}
+
+.hero-trust-stack {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  gap: 10px;
+  margin-top: 34px;
+}
+
+.hero-trust-pill-white {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background-color: var(--fx-white);
+  color: var(--fx-navy);
+  font-family: var(--fx-font-heading);
+  font-size: 0.8rem;
+  font-weight: 600;
+  padding: 7px 16px;
+  border-radius: var(--fx-radius-pill);
+  box-shadow: var(--fx-shadow-sm);
+}
+
+.hero-request-card {
+  background-color: var(--fx-white);
+  border-radius: var(--fx-radius-lg);
+  padding: 28px 26px;
+  max-width: 340px;
+  box-shadow: var(--fx-shadow-lg);
+}
+
+.hero-request-card h3 {
+  font-size: 1.35rem;
+  margin-bottom: 4px;
+}
+
+.hero-request-card .hero-input {
+  background-color: #F3F6F9;
+  border: 1px solid #E5ECF2;
+  border-radius: var(--fx-radius-pill);
+  padding: 9px 16px;
+  font-size: 0.86rem;
+}
+
+.hero-video-note {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  max-width: 340px;
+  color: rgba(255, 255, 255, 0.92);
+  font-size: 0.8rem;
+  font-style: italic;
+}
+
+.hero-play-btn {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background-color: var(--fx-white);
+  color: var(--fx-teal);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.25rem;
+  flex-shrink: 0;
+  box-shadow: 0 0 0 6px rgba(255, 255, 255, 0.25);
+}
+
+@media (max-width: 1199.98px) {
+  .offcanvas-fx .emron-nav-pill {
+    background: transparent !important;
+    border: none !important;
+    padding: 0 !important;
+    backdrop-filter: none !important;
+  }
+
+  .offcanvas-fx .navbar-nav .nav-link {
+    color: var(--fx-dark) !important;
+    border-radius: var(--fx-radius-pill);
+    padding: 10px 16px;
+  }
+
+  .offcanvas-fx .navbar-nav .nav-link.active {
+    background-color: #F3F6F9 !important;
+    color: var(--fx-teal) !important;
+  }
+
+  .offcanvas-fx .dropdown-toggle::after {
+    display: none;
+  }
+}
+
+@media (max-width: 991.98px) {
+  .emron-ref-hero {
+    min-height: 540px;
+    padding: 104px 0 56px;
+  }
+
+  .emron-ref-hero-overlay {
+    background: linear-gradient(180deg, rgba(9, 28, 50, 0.52) 0%, rgba(9, 28, 50, 0.84) 100%);
+  }
+}
+
+/* ==========================================================================
+   Emron Full-Width Hero Banner with Image Slider
+   ========================================================================== */
+.emron-hero {
+  position: relative;
+  min-height: 550px;
+  display: flex;
+  align-items: center;
+  padding: 68px 0;
+  background-color: var(--fx-navy-deep);
+  overflow: hidden;
+}
+
+.hero-banner-swiper {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+}
+
+.hero-banner-slide {
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(135deg, #091E36 0%, #102D50 55%, #164476 100%);
+  position: relative;
+}
+
+.hero-banner-slide img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.hero-banner-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, rgba(9, 30, 54, 0.9) 0%, rgba(16, 45, 80, 0.72) 55%, rgba(16, 45, 80, 0.35) 100%);
+  z-index: 1;
+  pointer-events: none;
+}
+
+.emron-hero .container {
+  position: relative;
+  z-index: 2;
+}
+
+.hero-banner-nav {
+  position: absolute;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 3;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.hero-banner-nav .swiper-pagination {
+  position: static;
+  width: auto;
+}
+
+.hero-banner-nav .swiper-pagination-bullet {
+  background: rgba(255, 255, 255, 0.55);
+  opacity: 1;
+}
+
+.hero-banner-nav .swiper-pagination-bullet-active {
+  background: var(--fx-teal-bright);
+  width: 22px;
+  border-radius: 6px;
+}
+
+.hero-slider-btn {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  background: rgba(9, 30, 54, 0.45);
+  color: var(--fx-white);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: var(--fx-transition);
+}
+
+.hero-slider-btn:hover {
+  background: var(--fx-teal);
+  border-color: var(--fx-teal);
+}
+
+.emron-hero .container {
+  position: relative;
+  z-index: 2;
+}
+
+.emron-hero-title {
+  font-size: clamp(2.25rem, 4.4vw, 3.6rem);
+  font-weight: 800;
+  color: var(--fx-white);
+  line-height: 1.14;
+  margin-bottom: 18px;
+}
+
+.emron-hero-desc {
+  color: rgba(255, 255, 255, 0.88);
+  font-size: 1.08rem;
+  max-width: 520px;
+  margin-bottom: 28px;
+}
+
+.hero-trust-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 28px;
+}
+
+.hero-trust-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 7px 14px;
+  border-radius: var(--fx-radius-pill);
+  background: rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  color: var(--fx-white);
+  font-size: 0.8rem;
+  font-weight: 500;
+}
+
+.hero-trust-badge i {
+  color: var(--fx-teal-bright);
+}
+
+.hero-floating-enquiry {
+  background: rgba(255, 255, 255, 0.97);
+  border-radius: var(--fx-radius-lg);
+  padding: 26px;
+  box-shadow: var(--fx-shadow-lg);
+  max-width: 360px;
+  margin-left: auto;
+}
+
+.hero-floating-enquiry h4 {
+  font-size: 1.1rem;
+  margin-bottom: 6px;
+}
+
+/* ==========================================================================
+   Partner / Accreditation Logo Marquee
+   ========================================================================== */
+.marquee-section {
+  background-color: var(--fx-white);
+  border-bottom: 1px solid var(--fx-border);
+  padding: 34px 0;
+  overflow: hidden;
+}
+
+.marquee-label {
+  font-family: var(--fx-font-heading);
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--fx-navy);
+  text-align: center;
+  margin-bottom: 18px;
+}
+
+.marquee-track-wrap {
+  overflow: hidden;
+  width: 100%;
+}
+
+.marquee-track {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  width: max-content;
+  animation: marqueeScroll 28s linear infinite;
+}
+
+.marquee-track-wrap:hover .marquee-track {
+  animation-play-state: paused;
+}
+
+.marquee-logo-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 22px;
+  background-color: var(--fx-light-card);
+  border: 1px solid var(--fx-border);
+  border-radius: var(--fx-radius-md);
+  flex-shrink: 0;
+  transition: var(--fx-transition);
+}
+
+.marquee-logo-item:hover {
+  border-color: var(--fx-teal);
+  background-color: var(--fx-white);
+}
+
+.marquee-logo-item img {
+  height: 36px;
+  width: auto;
+}
+
+.marquee-logo-text {
+  font-family: var(--fx-font-heading);
+  font-weight: 600;
+  font-size: 0.86rem;
+  color: var(--fx-navy);
+}
+
+@keyframes marqueeScroll {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+/* ==========================================================================
+   Emron About Section + Highlight Strip
+   ========================================================================== */
+.emron-about-photo-wrap {
+  position: relative;
+  border-radius: var(--fx-radius-lg);
+  overflow: hidden;
+  box-shadow: var(--fx-shadow-md);
+}
+
+.emron-about-photo-wrap img {
+  width: 100%;
+  aspect-ratio: 4 / 4.2;
+  object-fit: cover;
+}
+
+.emron-about-pill {
+  position: absolute;
+  bottom: 18px;
+  left: 18px;
+  background-color: var(--fx-white);
+  border-radius: var(--fx-radius-pill);
+  padding: 8px 18px;
+  box-shadow: var(--fx-shadow-md);
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--fx-font-heading);
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--fx-navy);
+}
+
+.emron-about-pill i {
+  color: var(--fx-teal);
+}
+
+.emron-info-strip {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  padding: 16px 20px;
+  border-radius: var(--fx-radius-md);
+  margin-bottom: 14px;
+}
+
+.emron-info-strip.tint-blue {
+  background-color: #EFF6FB;
+}
+
+.emron-info-strip.tint-warm {
+  background-color: #FBF7F0;
+}
+
+.emron-info-strip-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  background-color: var(--fx-white);
+  color: var(--fx-teal);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.15rem;
+  flex-shrink: 0;
+  box-shadow: var(--fx-shadow-sm);
+}
+
+.emron-info-strip h4 {
+  font-size: 0.98rem;
+  margin-bottom: 3px;
+}
+
+.emron-info-strip p {
+  font-size: 0.86rem;
+  margin-bottom: 0;
+}
+
+.about-stat-bar {
+  border-top: 1px solid var(--fx-border);
+  padding-top: 40px;
+  margin-top: 56px;
+}
+
+.about-stat-item {
+  text-align: center;
+}
+
+.about-stat-value {
+  font-family: var(--fx-font-heading);
+  font-size: clamp(1.65rem, 2.5vw, 2.2rem);
+  font-weight: 800;
+  color: var(--fx-navy);
+  line-height: 1.1;
+  margin-bottom: 6px;
+}
+
+.about-stat-value.is-teal {
+  color: var(--fx-teal);
+}
+
+.about-stat-label {
+  font-size: 0.85rem;
+  color: var(--fx-muted);
+}
+
+/* ==========================================================================
+   Emron 3-Column Split Vision / Why Choose Us Row
+   ========================================================================== */
+.vision-photo-card {
+  position: relative;
+  border-radius: var(--fx-radius-lg);
+  overflow: hidden;
+  height: 100%;
+  min-height: 320px;
+  box-shadow: var(--fx-shadow-md);
+}
+
+.vision-photo-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.vision-side-card {
+  background-color: var(--fx-light-card);
+  border: 1px solid var(--fx-border);
+  border-radius: var(--fx-radius-lg);
+  padding: 28px;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+/* ==========================================================================
+   Emron Service Cards (With Featured Teal Card!)
+   ========================================================================== */
+.service-card {
+  background-color: var(--fx-light-card);
+  border: 1px solid var(--fx-border);
+  border-radius: var(--fx-radius-lg);
+  padding: 28px 24px;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  transition: var(--fx-transition);
+}
+
+.service-card:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--fx-shadow-md);
+  background-color: var(--fx-white);
+}
+
+.service-card.is-featured {
+  background-color: var(--fx-teal);
+  border-color: var(--fx-teal);
+  color: var(--fx-white);
+  box-shadow: var(--fx-shadow-lg);
+}
+
+.service-card.is-featured h3,
+.service-card.is-featured p,
+.service-card.is-featured .service-read-more {
+  color: var(--fx-white);
+}
+
+.service-icon-box {
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  background-color: var(--fx-white);
+  color: var(--fx-teal);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.35rem;
+  margin-bottom: 18px;
+  box-shadow: var(--fx-shadow-sm);
+}
+
+.service-card.is-featured .service-icon-box {
+  background-color: rgba(255, 255, 255, 0.2);
+  color: var(--fx-white);
+  box-shadow: none;
+}
+
+.service-tag {
+  font-size: 0.7rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--fx-teal);
+  margin-bottom: 6px;
+}
+
+.service-card.is-featured .service-tag {
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.service-card h3 {
+  font-size: 1.15rem;
+  margin-bottom: 10px;
+}
+
+.service-card p {
+  font-size: 0.9rem;
+  flex-grow: 1;
+  margin-bottom: 18px;
+}
+
+.service-read-more {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-family: var(--fx-font-heading);
+  font-weight: 600;
+  font-size: 0.88rem;
+  color: var(--fx-navy);
+}
+
+.service-read-more:hover {
+  gap: 10px;
+}
+
+/* ==========================================================================
+   Emron Bento Grid + Accordion (Why Choose Us)
+   ========================================================================== */
+.bento-tile-card {
+  background-color: var(--fx-light-card);
+  border: 1px solid var(--fx-border);
+  border-radius: var(--fx-radius-lg);
+  padding: 24px;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.bento-tile-img {
+  border-radius: var(--fx-radius-lg);
+  width: 100%;
+  height: 100%;
+  min-height: 210px;
+  object-fit: cover;
+  box-shadow: var(--fx-shadow-sm);
+}
+
+.emron-accordion .accordion-item {
+  border: none;
+  border-bottom: 1px solid var(--fx-border);
+  background: transparent;
+}
+
+.emron-accordion .accordion-button {
+  font-family: var(--fx-font-heading);
+  font-weight: 600;
+  font-size: 1rem;
+  color: var(--fx-navy);
+  background: transparent;
+  padding: 16px 4px;
+  box-shadow: none;
+}
+
+.emron-accordion .accordion-button:not(.collapsed) {
+  color: var(--fx-teal);
+}
+
+.emron-accordion .accordion-body {
+  padding: 0 4px 16px;
+  color: var(--fx-muted);
+  font-size: 0.92rem;
+}
+
+/* ==========================================================================
+   Emron Staggered 4-Step Process
+   ========================================================================== */
+.emron-step-col {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  height: 100%;
+}
+
+.emron-step-badge {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background-color: var(--fx-teal);
+  color: var(--fx-white);
+  font-family: var(--fx-font-heading);
+  font-weight: 700;
+  font-size: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 8px 20px rgba(29, 155, 140, 0.28);
+  flex-shrink: 0;
+}
+
+.emron-step-card {
+  background-color: var(--fx-light-card);
+  border: 1px solid var(--fx-border);
+  border-radius: var(--fx-radius-lg);
+  padding: 24px 20px;
+  text-align: center;
+  width: 100%;
+  flex-grow: 1;
+  transition: var(--fx-transition);
+}
+
+.emron-step-card:hover {
+  background-color: var(--fx-white);
+  box-shadow: var(--fx-shadow-md);
+}
+
+.emron-step-card h4 {
+  font-size: 1.05rem;
+  margin-bottom: 8px;
+}
+
+.emron-step-card p {
+  font-size: 0.88rem;
+  margin-bottom: 0;
+}
+
+/* ==========================================================================
+   Emron Testimonials Bento Grid
+   ========================================================================== */
+.testimonial-card {
+  background-color: var(--fx-light-card);
+  border: 1px solid var(--fx-border);
+  border-radius: var(--fx-radius-lg);
+  padding: 24px;
+  height: 100%;
+}
+
+.star-row {
+  color: #F59E0B;
+  font-size: 0.9rem;
+}
+
+.testimonial-center-card {
+  background-color: var(--fx-white);
+  border: 1px solid var(--fx-border);
+  border-radius: var(--fx-radius-lg);
+  padding: 24px;
+  text-align: center;
+  height: 100%;
+  box-shadow: var(--fx-shadow-sm);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.testimonial-center-card img {
+  border-radius: var(--fx-radius-md);
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  margin-bottom: 16px;
+}
+
+/* ==========================================================================
+   Emron Pricing / Health Packages (Tall Navy Center Card!)
+   ========================================================================== */
+.package-card {
+  background-color: var(--fx-white);
+  border: 1px solid var(--fx-border);
+  border-radius: var(--fx-radius-lg);
+  padding: 36px 28px;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  box-shadow: var(--fx-shadow-sm);
+  transition: var(--fx-transition);
+}
+
+.package-card:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--fx-shadow-lg);
+}
+
+.package-card.featured {
+  background-color: var(--fx-navy-deep);
+  border-color: var(--fx-navy-deep);
+  color: var(--fx-white);
+  padding: 46px 30px;
+  box-shadow: var(--fx-shadow-lg);
+}
+
+.package-card.featured h3,
+.package-card.featured .package-price-label {
+  color: var(--fx-white);
+}
+
+.package-card.featured p,
+.package-card.featured li {
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.package-icon-circle {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  background-color: var(--fx-light);
+  color: var(--fx-teal);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.35rem;
+  margin: 0 auto 16px;
+}
+
+.package-card.featured .package-icon-circle {
+  background-color: rgba(255, 255, 255, 0.14);
+  color: var(--fx-teal-bright);
+}
+
+.package-price-label {
+  font-family: var(--fx-font-heading);
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: var(--fx-teal);
+  margin: 12px 0 20px;
+  padding-bottom: 18px;
+  border-bottom: 1px solid var(--fx-border);
+}
+
+.package-card.featured .package-price-label {
+  border-bottom-color: rgba(255, 255, 255, 0.16);
+  color: var(--fx-white);
+}
+
+.package-list {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 28px;
+  flex-grow: 1;
+  text-align: left;
+}
+
+.package-list li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 12px;
+  font-size: 0.9rem;
+}
+
+.package-list i {
+  color: var(--fx-teal);
+}
+
+/* ==========================================================================
+   Emron Rounded Dark CTA Banner
+   ========================================================================== */
+.emron-cta-box {
+  position: relative;
+  border-radius: var(--fx-radius-lg);
+  overflow: hidden;
+  background-color: var(--fx-navy-deep);
+  background-size: cover;
+  background-position: center right;
+  padding: 56px 48px;
+  color: var(--fx-white);
+}
+
+.emron-cta-box::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, rgba(9, 30, 54, 0.94) 0%, rgba(16, 45, 80, 0.78) 55%, rgba(16, 45, 80, 0.35) 100%);
+  z-index: 1;
+}
+
+.emron-cta-box .row {
+  position: relative;
+  z-index: 2;
+}
+
+.emron-cta-box h2 {
+  color: var(--fx-white);
+  font-size: clamp(1.75rem, 3vw, 2.4rem);
+  margin-bottom: 12px;
+}
+
+.emron-cta-box p {
+  color: rgba(255, 255, 255, 0.85);
+}
+
+/* ==========================================================================
+   Emron 3-Card Gallery / Highlights
+   ========================================================================== */
+.emron-gallery-card {
+  background-color: var(--fx-white);
+  border-radius: var(--fx-radius-lg);
+  overflow: hidden;
+  border: 1px solid var(--fx-border);
+  box-shadow: var(--fx-shadow-sm);
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  transition: var(--fx-transition);
+}
+
+.emron-gallery-card:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--fx-shadow-md);
+}
+
+.emron-gallery-thumb {
+  position: relative;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  display: block;
+}
+
+.emron-gallery-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.emron-gallery-card:hover .emron-gallery-thumb img {
+  transform: scale(1.06);
+}
+
+.emron-gallery-tag {
+  position: absolute;
+  bottom: 12px;
+  left: 14px;
+  background-color: var(--fx-white);
+  color: var(--fx-navy);
+  font-family: var(--fx-font-heading);
+  font-size: 0.74rem;
+  font-weight: 600;
+  padding: 5px 12px;
+  border-radius: var(--fx-radius-pill);
+  box-shadow: var(--fx-shadow-sm);
+}
+
+.emron-gallery-body {
+  padding: 22px;
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.emron-gallery-body h4 {
+  font-size: 1.08rem;
+  margin-bottom: 8px;
+}
+
+.emron-gallery-body p {
+  font-size: 0.88rem;
+  flex-grow: 1;
+  margin-bottom: 14px;
+}
+
+/* Gallery Grid (for gallery.html) */
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.gallery-item {
+  position: relative;
+  border-radius: var(--fx-radius-md);
+  overflow: hidden;
+  display: block;
+  aspect-ratio: 4 / 3;
+  box-shadow: var(--fx-shadow-sm);
+}
+
+.gallery-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.gallery-item:hover img {
+  transform: scale(1.06);
+}
+
+.gallery-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(16, 45, 80, 0.8) 0%, rgba(16, 45, 80, 0.1) 60%);
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 20px;
+  opacity: 0;
+  transition: var(--fx-transition);
+}
+
+.gallery-item:hover .gallery-overlay {
+  opacity: 1;
+}
+
+.gallery-overlay span {
+  color: var(--fx-white);
+  font-family: var(--fx-font-heading);
+  font-weight: 600;
+  font-size: 1rem;
+}
+
+/* ==========================================================================
+   Contact, Inner Page Hero, Footer & Floating Actions
+   ========================================================================== */
+.contact-card {
+  background-color: var(--fx-white);
+  border: 1px solid var(--fx-border);
+  border-radius: var(--fx-radius-lg);
+  padding: 34px;
+  box-shadow: var(--fx-shadow-sm);
+  height: 100%;
+}
+
+.form-control,
+.form-select {
+  border-radius: 12px;
+  border: 1px solid var(--fx-border);
+  padding: 11px 15px;
+  font-size: 0.94rem;
+}
+
+.form-control:focus,
+.form-select:focus {
+  border-color: var(--fx-teal);
+  box-shadow: 0 0 0 0.2rem rgba(29, 155, 140, 0.16);
+}
+
+.page-hero {
+  background: linear-gradient(135deg, var(--fx-navy-deep) 0%, #164476 100%);
+  color: var(--fx-white);
+  padding: 64px 0;
+}
+
+.page-hero h1 {
+  color: var(--fx-white);
+  font-size: clamp(1.9rem, 3.4vw, 2.75rem);
+  margin-bottom: 10px;
+}
+
+.page-hero .breadcrumb-item,
+.page-hero .breadcrumb-item a {
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 0.9rem;
+}
+
+.page-hero .breadcrumb-item.active {
+  color: var(--fx-teal-bright);
+}
+
+.site-footer {
+  background-color: var(--fx-navy-deep);
+  color: rgba(255, 255, 255, 0.78);
+  padding: 72px 0 32px;
+}
+
+.site-footer h5 {
+  color: var(--fx-white);
+  font-size: 1.05rem;
+  margin-bottom: 18px;
+}
+
+.footer-links {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-links li {
+  margin-bottom: 9px;
+}
+
+.footer-links a {
+  color: rgba(255, 255, 255, 0.76);
+  font-size: 0.9rem;
+}
+
+.footer-links a:hover {
+  color: var(--fx-teal-bright);
+  padding-left: 4px;
+}
+
+.footer-bottom {
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+  margin-top: 44px;
+  padding-top: 22px;
+  font-size: 0.86rem;
+  color: rgba(255, 255, 255, 0.65);
+}
+
+.floating-actions {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  z-index: 1040;
+}
+
+.float-btn {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--fx-white);
+  font-size: 1.25rem;
+  box-shadow: var(--fx-shadow-lg);
+  border: none;
+  cursor: pointer;
+  transition: var(--fx-transition);
+}
+
+.float-btn:hover {
+  transform: translateY(-3px);
+  color: var(--fx-white);
+}
+
+.float-btn-call {
+  background-color: var(--fx-teal);
+}
+
+.float-btn-top {
+  background-color: var(--fx-navy);
+  opacity: 0;
+  visibility: hidden;
+}
+
+.float-btn-top.show {
+  opacity: 1;
+  visibility: visible;
+}
+
+/* ==========================================================================
+   Responsive
+   ========================================================================== */
+@media (max-width: 1199.98px) {
+  .offcanvas-fx {
+    max-width: 310px;
+  }
+
+  .offcanvas-fx .navbar-nav .nav-link {
+    border-radius: 10px;
+    padding: 10px 14px;
+  }
+
+  .offcanvas-fx .dropdown-menu {
+    border: none;
+    box-shadow: none;
+    background-color: var(--fx-light);
+    margin-top: 4px;
+    margin-bottom: 6px;
+  }
+}
+
+@media (max-width: 991.98px) {
+  .section-pad {
+    padding: 64px 0;
+  }
+
+  .emron-hero {
+    min-height: auto;
+    padding: 56px 0;
+  }
+
+  .hero-floating-enquiry {
+    max-width: 100%;
+    margin-top: 28px;
+  }
+
+  .emron-cta-box {
+    padding: 36px 24px;
+  }
+
+  .gallery-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 575.98px) {
+  .gallery-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .contact-card {
+    padding: 24px;
+  }
+}
+@media (min-width: 1200px) {
+    .navbar-expand-xl .navbar-nav .nav-link {
+        padding-right: none;
+        padding-left: none;
+    }
+}
