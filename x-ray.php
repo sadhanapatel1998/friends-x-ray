@@ -41,49 +41,82 @@ $relatedServices = array_values(array_filter($services, static function (array $
         <!-- Left Main Content -->
         <div class="col-lg-8" data-aos="fade-up">
           <div class="service-detail-content">
-            <span class="friends-eyebrow"><i class="bi bi-activity"></i> Proposed Diagnostic Category</span>
-            <h2 class="section-title h2 mb-3">Overview</h2>
+            <span class="friends-eyebrow">
+              <i class="bi bi-activity"></i> Digital X-Ray
+            </span>
+
+            <h2 class="section-title h2 mb-3">Digital X-Ray Overview</h2>
             <p>
-              Digital X-Ray imaging is a foundational diagnostic tool used to capture clear internal views of bones,
-              chest structures, and soft-tissue regions. At Friends X-Ray Centre – Diagnostics &amp; Imaging, our focus
-              is on delivering dependable radiographic support with patient comfort and clear communication.
+              A digital X-ray captures images of a specific part of the body, such as
+              the chest, bones, or joints. These images help your doctor assess the area
+              of concern and decide whether further evaluation is needed.
+            </p>
+            <p>
+              At Friends X-Ray Center Diagnostic &amp; Imaging in Shakurpur, New Delhi,
+              our team can help you confirm the views requested by your doctor, explain
+              what to expect during the examination, and guide you on report collection.
             </p>
 
-            <h3 class="h4 mt-4 mb-3">What We Offer</h3>
+            <h3 class="h4 mt-4 mb-3">X-Ray Services &amp; Patient Guidance</h3>
             <div class="service-offer-list">
               <div class="service-offer-item">
-                <h4>1. Chest &amp; Respiratory Radiographs</h4>
-                <p>Supports physicians in evaluating lung fields, airways, and thoracic structures as advised
-                  clinically.</p>
-              </div>
-              <div class="service-offer-item">
-                <h4>2. Bone &amp; Joint Imaging</h4>
-                <p>Clear views for assessing fractures, joint alignment, and musculoskeletal concerns across
-                  extremities.</p>
-              </div>
-              <div class="service-offer-item">
-                <h4>3. Spine &amp; Cervical Views</h4>
-                <p>Targeted radiographic angles to assist in evaluating spinal posture, alignment, and back discomfort.
+                <h4>1. Chest X-Ray</h4>
+                <p>
+                  A chest X-ray gives your doctor a view of the lungs, ribs, and
+                  surrounding chest structures. It may be requested as part of an
+                  initial assessment or to compare with earlier chest images.
                 </p>
               </div>
+
+              <div class="service-offer-item">
+                <h4>2. Bone &amp; Joint X-Ray</h4>
+                <p>
+                  Targeted X-rays help your doctor assess suspected fractures,
+                  joint alignment, and changes following an injury. The area and views
+                  are selected based on your referral, whether it’s for a wrist,
+                  shoulder, knee, or another joint.
+                </p>
+              </div>
+
+              <div class="service-offer-item">
+                <h4>3. Spine &amp; Neck X-Ray</h4>
+                <p>
+                  These images help your doctor examine bone structure and alignment
+                  in the requested part of the spine. Your referral may specify the
+                  neck, upper back, or lower back, along with the views needed.
+                </p>
+              </div>
+
               <div class="service-offer-item">
                 <h4>4. Abdominal &amp; Pelvic X-Ray</h4>
-                <p>Routine plain radiographic views performed according to your referring doctor’s prescription.</p>
+                <p>
+                  Your doctor may request an abdominal or pelvic X-ray to help evaluate
+                  a specific concern. When enquiring, share the examination name
+                  written on your referral so our team can confirm availability and
+                  let you know about any preparation.
+                </p>
               </div>
+
               <div class="service-offer-item">
-                <h4>5. Preparation &amp; Patient Guidance</h4>
-                <p>Wear comfortable clothing without metal zippers or jewellery over the examination area, and inform
-                  staff if you may be pregnant.</p>
+                <h4>5. Preparing for Your X-Ray</h4>
+                <p>
+                  Bring your doctor’s referral and any previous images or reports for
+                  the same concern. If you have difficulty standing or moving into
+                  certain positions, let our team know when you enquire so they can
+                  explain how the examination is usually carried out.
+                </p>
               </div>
             </div>
 
             <hr class="my-4 opacity-25">
 
-            <h3 class="h4 mb-3">Why It Matters</h3>
+            <h3 class="h4 mb-3">How X-Ray Imaging Helps</h3>
             <p class="mb-4">
-              Timely and clear radiographic imaging helps clinicians make informed healthcare decisions. Every visit at
-              Friends X-Ray Centre is guided by hygiene, attentive staff, and straightforward support from check-in to
-              report collection.
+              Your doctor reviews X-ray findings alongside your symptoms, medical
+              history, and physical examination. For follow-up visits, earlier images
+              may help your doctor compare changes over time. This can be useful when
+              checking how a bone injury is healing or reviewing a previously noted
+              finding.
             </p>
 
             <div class="row g-3">
@@ -91,22 +124,22 @@ $relatedServices = array_values(array_filter($services, static function (array $
                 <div class="service-info-box tint-neutral h-100">
                   <h4 class="h5 mb-3">Who This Service Is For</h4>
                   <ul class="service-bullet-list mb-0">
-                    <li>Patients referred for chest or skeletal evaluation</li>
-                    <li>Individuals with suspected fractures or joint pain</li>
-                    <li>Routine pre-employment or physician-advised checks</li>
-                    <li>Anyone requiring clear radiographic comparison</li>
+                    <li>Patients referred for a chest X-ray as part of a medical evaluation</li>
+                    <li>People advised to get imaging after a fall or suspected bone injury</li>
+                    <li>Patients referred for specific views of the spine, neck, or joints</li>
+                    <li>Patients returning for follow-up imaging to compare with earlier results</li>
                   </ul>
                 </div>
               </div>
 
               <div class="col-md-6">
                 <div class="service-info-box tint-mint h-100">
-                  <h4 class="h5 mb-3">Benefits of Choosing Friends</h4>
+                  <h4 class="h5 mb-3">How Our Team Can Help</h4>
                   <ul class="service-bullet-list mb-0">
-                    <li>Quality-focused diagnostic &amp; hygiene workflows</li>
-                    <li>Courteous staff and calm examination rooms</li>
-                    <li>Clear pre-test instructions before your visit</li>
-                    <li>Direct front-desk help at +91 98105 33520</li>
+                    <li>Check the requested examination and views listed on your referral</li>
+                    <li>Explain what to bring and confirm any preparation before your visit</li>
+                    <li>Guide you through the positions needed for each requested view</li>
+                    <li>Let you know when your report is expected and how to collect it</li>
                   </ul>
                 </div>
               </div>
@@ -117,7 +150,7 @@ $relatedServices = array_values(array_filter($services, static function (array $
               data-aos="fade-up">
               <div class="row align-items-center g-4">
                 <div class="col-lg-10">
-                  <h2>Confirm Availability &amp; Timing</h2>
+                  <h2>Book Your X-Ray Appointment</h2>
                   <p class="mb-4">
                     Please confirm specific X-Ray view availability with our centre prior to visiting.
                   </p>
@@ -138,26 +171,7 @@ $relatedServices = array_values(array_filter($services, static function (array $
 
         <!-- Right Sticky Sidebar: Rest of Services (Title + SVG Icon Only) -->
         <aside class="col-lg-4">
-          <div class="related-services-sidebar">
-            <h3 class="related-services-title">Related Services</h3>
-            <div class="related-services-list">
-              <?php foreach ($relatedServices as $idx => $svc):
-                $svcSlug = $svc['slug'] ?? '';
-                $svcHref = $svcSlug === 'x-ray' ? 'x-ray.php' : 'service-details.html?service=' . urlencode($svcSlug);
-                ?>
-                <a href="<?= htmlspecialchars($svcHref); ?>"
-                  class="related-service-card <?= $idx === 0 ? 'is-featured' : ''; ?>">
-                  <div class="related-service-icon" aria-hidden="true">
-                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" stroke="currentColor"
-                      stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-                      <?= $svc['icon']; ?>
-                    </svg>
-                  </div>
-                  <h4 class="related-service-name"><?= htmlspecialchars($svc['title']); ?></h4>
-                </a>
-              <?php endforeach; ?>
-            </div>
-          </div>
+           <?php include 'includes/services-sidebar.php'; ?>
         </aside>
       </div>
     </div>
