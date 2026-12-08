@@ -57,7 +57,7 @@ require_once __DIR__ . '/includes/data.php';
               </div>
               <h3><?= htmlspecialchars($service['title']); ?></h3>
               <p><?= htmlspecialchars($service['description']); ?></p>
-              <a href="service-details.php?service=<?= urlencode($service['slug']); ?>" class="service-read-more">
+              <a href="<?= htmlspecialchars($service['slug']); ?>.php" class="service-read-more">
                 Read More
                 <i class="bi bi-arrow-right"></i>
               </a>

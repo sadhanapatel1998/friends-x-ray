@@ -24,14 +24,11 @@ require_once __DIR__ . '/includes/data.php';
                         compassionate patient care.
                     </p>
 
-                    <!-- <div class="d-flex flex-wrap align-items-center justify-content-center justify-content-lg-start gap-4">
-                        <a href="appointment.html" class="btn-fx btn-fx-teal">
-                            Book an Appointment
-                        </a>
-                        <a href="services.html" class="friends-hero-link">
+                    <div class="d-flex d-md-none flex-wrap align-items-center justify-content-center gap-4">
+                        <a href="services.php" class="friends-hero-link">
                             Explore Our Services <i class="bi bi-arrow-up-right"></i>
                         </a>
-                    </div> -->
+                    </div>
 
                     <!-- Stacked White Pill Trust Badges (Desktop/Tablet) -->
                     <div class="hero-trust-stack d-none d-md-flex">
@@ -64,35 +61,36 @@ require_once __DIR__ . '/includes/data.php';
                             Please fill your information so we can get in touch with you.
                         </p>
 
-                        <form class="needs-validation-fx" novalidate>
+                        <form class="needs-validation-fx" action="includes/handle-enquiry.php" method="POST" novalidate>
+                            <input type="hidden" name="form_type" value="callback">
+                            <div class="d-none" aria-hidden="true">
+                                <input type="text" name="hp_field" tabindex="-1" autocomplete="off">
+                            </div>
                             <div class="mb-2">
                                 <label for="heroCallName" class="form-label small fw-semibold mb-1">Name <span
                                         class="text-danger">*</span></label>
-                                <input type="text" class="form-control hero-input" id="heroCallName"
-                                    placeholder="Your full name" required>
-                                <div class="invalid-feedback">Please enter your name.</div>
+                                <input type="text" class="form-control hero-input" id="heroCallName" name="name"
+                                    placeholder="Your full name" minlength="2" maxlength="80" required>
+                                <div class="invalid-feedback">Please enter a valid full name (letters only).</div>
                             </div>
                             <div class="mb-2">
                                 <label for="heroCallPhone" class="form-label small fw-semibold mb-1">Phone <span
                                         class="text-danger">*</span></label>
-                                <input type="tel" class="form-control hero-input" id="heroCallPhone"
-                                    placeholder="+91 98105 33520" required>
-                                <div class="invalid-feedback">Please enter a valid 10-digit phone number.</div>
+                                <input type="tel" class="form-control hero-input" id="heroCallPhone" name="phone"
+                                    placeholder="+91 98105 33520" inputmode="tel" required>
+                                <div class="invalid-feedback">Please enter a valid 10-digit mobile number.</div>
                             </div>
                             <div class="mb-3">
                                 <label for="heroCallEmail" class="form-label small fw-semibold mb-1">Email <span
                                         class="text-danger">*</span></label>
-                                <input type="email" class="form-control hero-input" id="heroCallEmail"
+                                <input type="email" class="form-control hero-input" id="heroCallEmail" name="email"
                                     placeholder="name@example.com" required>
                                 <div class="invalid-feedback">Please enter a valid email address.</div>
                             </div>
                             <button type="submit" class="btn-fx btn-fx-teal w-100">
                                 Request A Call
                             </button>
-                            <div class="alert alert-info mt-2 mb-0 py-2 px-3 small d-none form-integration-notice"
-                                role="alert">
-                                Validation passed — connect backend API for live callback requests, or call <a
-                                    href="tel:+919810533520" class="alert-link">+91 98105 33520</a>.
+                            <div class="alert mt-2 mb-0 py-2 px-3 small d-none form-integration-notice" role="alert">
                             </div>
                         </form>
                     </div>
@@ -112,7 +110,7 @@ require_once __DIR__ . '/includes/data.php';
     <section id="about" class="section-pad">
         <div class="container">
             <div class="row align-items-center g-5">
-                <div class="col-lg-5" data-aos="fade-right">
+                <div class="col-lg-5 order-2 order-lg-1" data-aos="fade-right">
                     <div class="friends-about-photo-wrap">
                         <img src="assets/images/about/about-centre.jpg"
                             onerror="this.onerror=null;this.src='assets/images/placeholder-medical.svg';"
@@ -124,7 +122,7 @@ require_once __DIR__ . '/includes/data.php';
                     </div>
                 </div>
 
-                <div class="col-lg-7" data-aos="fade-left">
+                <div class="col-lg-7 order-1 order-lg-2" data-aos="fade-left">
                     <span class="friends-eyebrow"><i class="bi bi-hospital-fill"></i> About Us</span>
                     <h2 class="section-title">Where Quality Diagnostics Meet Compassionate Care</h2>
                     <p class="mb-4">
@@ -330,8 +328,7 @@ require_once __DIR__ . '/includes/data.php';
                             </span> -->
                             <h3><?= htmlspecialchars($service['title']); ?></h3>
                             <p><?= htmlspecialchars($service['description']); ?></p>
-                            <a href="service-details.php?service=<?= urlencode($service['slug']); ?>"
-                                class="service-read-more">
+                            <a href="<?= htmlspecialchars($service['slug']); ?>.php" class="service-read-more">
                                 Read More
                                 <i class="bi bi-arrow-right"></i>
                             </a>
@@ -674,7 +671,7 @@ require_once __DIR__ . '/includes/data.php';
                     <h2 class="section-title mb-0">Latest Diagnostic &amp; Health Articles</h2>
                 </div>
                 <div class="col-lg-5 text-lg-end" data-aos="fade-up">
-                    <a href="services.html" class="btn-fx btn-fx-teal">Explore Services</a>
+                    <a href="services.php" class="btn-fx btn-fx-teal">Explore Services</a>
                 </div>
             </div>
 

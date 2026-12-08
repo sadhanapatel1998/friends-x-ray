@@ -73,30 +73,34 @@ ob_start();
                         <p class="small text-muted mb-4">Complete the form below or call <a href="tel:+919810533520">+91
                                 98105 33520</a>.</p>
 
-                        <form class="needs-validation-fx" novalidate>
+                        <form class="needs-validation-fx" action="includes/handle-enquiry.php" method="POST" novalidate>
+                            <input type="hidden" name="form_type" value="contact">
+                            <div class="d-none" aria-hidden="true">
+                                <input type="text" name="hp_field" tabindex="-1" autocomplete="off">
+                            </div>
                             <div class="row g-3">
                                 <div class="col-md-6">
                                     <label for="contactName" class="form-label fw-medium">Full Name *</label>
-                                    <input type="text" class="form-control" id="contactName" required
-                                        placeholder="Enter your full name">
-                                    <div class="invalid-feedback">Please enter your full name.</div>
+                                    <input type="text" class="form-control" id="contactName" name="name" required
+                                        minlength="2" maxlength="80" placeholder="Enter your full name">
+                                    <div class="invalid-feedback">Please enter a valid full name (letters only).</div>
                                 </div>
                                 <div class="col-md-6">
                                     <label for="contactPhone" class="form-label fw-medium">Phone Number *</label>
-                                    <input type="tel" class="form-control" id="contactPhone" required
-                                        placeholder="+91 98105 33520">
-                                    <div class="invalid-feedback">Please enter a valid 10-digit phone number.</div>
+                                    <input type="tel" class="form-control" id="contactPhone" name="phone" required
+                                        inputmode="tel" placeholder="+91 98105 33520">
+                                    <div class="invalid-feedback">Please enter a valid 10-digit mobile number.</div>
                                 </div>
                                 <div class="col-md-6">
                                     <label for="contactEmail" class="form-label fw-medium">Email Address</label>
-                                    <input type="email" class="form-control" id="contactEmail"
+                                    <input type="email" class="form-control" id="contactEmail" name="email"
                                         placeholder="name@example.com">
                                     <div class="invalid-feedback">Please enter a valid email address.</div>
                                 </div>
                                 <div class="col-md-6">
                                     <label for="contactService" class="form-label fw-medium">Select Diagnostic Service
                                         *</label>
-                                    <select class="form-select" id="contactService" required>
+                                    <select class="form-select" id="contactService" name="service" required>
                                         <option value="" selected disabled>Choose a service...</option>
                                         <option value="X-Ray">X-Ray (Proposed Category)</option>
                                         <option value="Ultrasound">Ultrasound (Proposed Category)</option>
@@ -109,15 +113,11 @@ ob_start();
                                     </select>
                                     <div class="invalid-feedback">Please select a diagnostic service.</div>
                                 </div>
-                                <div class="col-md-6">
-                                    <label for="contactDate" class="form-label fw-medium">Preferred Date *</label>
-                                    <input type="date" class="form-control" id="contactDate" required>
-                                    <div class="invalid-feedback">Please select a preferred date.</div>
-                                </div>
                                 <div class="col-12">
                                     <label for="contactMessage" class="form-label fw-medium">Message</label>
-                                    <textarea class="form-control" id="contactMessage" rows="4"
-                                        placeholder="Write your message..."></textarea>
+                                    <textarea class="form-control" id="contactMessage" name="message" rows="4"
+                                        maxlength="1000" placeholder="Write your message..."></textarea>
+                                    <div class="invalid-feedback">Message must be 1000 characters or fewer.</div>
                                 </div>
                                 <div class="col-12">
                                     <button type="submit" class="btn-fx btn-fx-primary">
@@ -126,12 +126,7 @@ ob_start();
                                 </div>
                             </div>
 
-                            <div class="alert alert-info mt-4 mb-0 d-none form-integration-notice" role="alert">
-                                <strong>Validation Passed — Backend Integration Required:</strong> Connect a backend
-                                endpoint or email API to process live form submissions, or call <a
-                                    href="tel:+919810533520" class="alert-link">+91 98105 33520</a> for direct
-                                assistance.
-                            </div>
+                            <div class="alert mt-4 mb-0 d-none form-integration-notice" role="alert"></div>
                         </form>
                     </div>
                 </div>

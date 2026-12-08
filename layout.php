@@ -1,12 +1,48 @@
+<?php require_once __DIR__ . '/includes/seo.php'; ?>
 <!DOCTYPE html>
 <html lang="en">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Friends X-Ray Centre – Diagnostics &amp; Imaging | Shakurpur, New Delhi</title>
-    <meta name="description"
-        content="Friends X-Ray Centre – Diagnostics & Imaging in Shakurpur, New Delhi. Reliable diagnostic and imaging services with quality, accuracy, and compassionate patient care.">
+    <title><?= htmlspecialchars($seoTitle); ?></title>
+    <meta name="description" content="<?= htmlspecialchars($seoDescription); ?>">
+    <meta name="keywords" content="<?= htmlspecialchars($seoKeywords); ?>">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="<?= htmlspecialchars($canonicalUrl); ?>">
+
+    <!-- Open Graph / Social Meta -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Friends X-Ray Centre – Diagnostics &amp; Imaging">
+    <meta property="og:title" content="<?= htmlspecialchars($seoTitle); ?>">
+    <meta property="og:description" content="<?= htmlspecialchars($seoDescription); ?>">
+    <meta property="og:url" content="<?= htmlspecialchars($canonicalUrl); ?>">
+    <meta property="og:image" content="<?= htmlspecialchars($seoOgImage); ?>">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="<?= htmlspecialchars($seoTitle); ?>">
+    <meta name="twitter:description" content="<?= htmlspecialchars($seoDescription); ?>">
+
+    <?php if ($currentPage === 'index.php'): ?>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "MedicalClinic",
+      "name": "Friends X-Ray Centre – Diagnostics & Imaging",
+      "url": <?= json_encode($canonicalUrl, JSON_UNESCAPED_SLASHES); ?>,
+      "telephone": "+91-98105-33520",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Yadav Market, WZ 2, Road No. 43, Shakurpur Village, Shakurpur",
+        "addressLocality": "New Delhi",
+        "addressRegion": "Delhi",
+        "postalCode": "110034",
+        "addressCountry": "IN"
+      }
+    }
+    </script>
+    <?php endif; ?>
 
     <!-- Favicons -->
     <link rel="icon" type="image/x-icon" href="assets/favicon/favicon.ico">
@@ -44,8 +80,14 @@
     <?= $content ?? ''; ?>
     <?php require_once('includes/footer.php') ?>
 
-    <!-- Floating Call & Back-to-Top Buttons -->
+    <!-- Floating WhatsApp, Call & Back-to-Top Buttons -->
     <div class="floating-actions">
+        <a href="https://wa.me/919810533520?text=Hello%20Friends%20X-Ray%20Centre%2C%20I%20would%20like%20to%20enquire%20about%20a%20diagnostic%20test."
+            target="_blank" rel="noopener noreferrer"
+            class="float-btn float-btn-whatsapp" aria-label="Chat on WhatsApp"
+            title="WhatsApp +91 98105 33520">
+            <i class="bi bi-whatsapp"></i>
+        </a>
         <a href="tel:+919810533520" class="float-btn float-btn-call" aria-label="Call Friends X-Ray Centre"
             title="Call +91 98105 33520">
             <i class="bi bi-telephone-fill"></i>

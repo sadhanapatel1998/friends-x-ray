@@ -197,7 +197,7 @@ $blogs = [
         'read_time' => '3 min read',
         'image' => 'assets/images/blog/blog-1.jpg',
         'excerpt' => 'Simple pre-test checklist covering hydration, fasting windows, and carrying prior medical records for a smooth visit.',
-        'link' => 'service-details.html?service=ultrasound',
+        'link' => 'ultrasound.php',
     ],
     [
         'title' => 'Understanding Digital X-Ray & Diagnostic Imaging Reports',
@@ -206,7 +206,7 @@ $blogs = [
         'read_time' => '4 min read',
         'image' => 'assets/images/blog/blog-2.jpg',
         'excerpt' => 'What to expect during a digital X-ray appointment and how clear imaging assists your physician in clinical evaluation.',
-        'link' => 'service-details.html?service=x-ray',
+        'link' => 'x-ray.php',
     ],
     [
         'title' => 'Why Routine Preventive Health Checkups Matter',
@@ -215,7 +215,7 @@ $blogs = [
         'read_time' => '3 min read',
         'image' => 'assets/images/blog/blog-3.jpg',
         'excerpt' => 'Learn how periodic diagnostic screenings help you and your doctor monitor key wellness markers proactively.',
-        'link' => 'packages.html',
+        'link' => 'health-checkups.php',
     ],
 ];
 ?>

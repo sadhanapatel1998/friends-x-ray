@@ -26,17 +26,21 @@ ob_start();
 </section>
 
 <main>
-        <section class="section-pad">
-            <div class="container">
-                <div class="text-center mx-auto mb-5 aos-init aos-animate" style="max-width: 800px;" data-aos="fade-up">
-                    <span class="friends-eyebrow"><i class="bi bi-image-fill"></i> Facility Tour</span>
+    <section class="section-pad">
+        <div class="container">
+            <div class="text-center mx-auto mb-5 aos-init aos-animate" style="max-width: 800px;" data-aos="fade-up">
+                <!-- <span class="friends-eyebrow"><i class="bi bi-image-fill"></i> Facility Tour</span>
                     <h2 class="section-title">Inside Friends X-Ray Centre</h2>
                     <p class="section-subtitle mx-auto">
                         Click any photograph below to view in full-screen lightbox mode.
-                    </p>
-                </div>
+                    </p> -->
 
-                <div class="gallery-grid" data-aos="fade-up">
+                <p class="section-subtitle mx-auto">
+                    Our photo gallery is coming soon. 
+                </p>    
+            </div>
+
+            <!-- <div class="gallery-grid" data-aos="fade-up">
                     <a href="assets/images/about-centre.jpg" class="gallery-item glightbox"
                         data-gallery="centre-gallery-page" data-title="Reception &amp; Patient Lounge">
                         <img src="assets/images/about-centre.jpg"
@@ -79,9 +83,9 @@ ob_start();
                             alt="Patient Consultation Room">
                         <div class="gallery-overlay"><span>Patient Consultation</span></div>
                     </a>
-                </div>
-            </div>
-        </section>
+                </div> -->
+        </div>
+    </section>
 </main>
 
 

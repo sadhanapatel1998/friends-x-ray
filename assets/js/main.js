@@ -261,36 +261,119 @@ function initCounters() {
 }
 
 /**
- * Client-Side Form Validation
- * Note: Does NOT fake a successful backend submission. Displays a clear
- * integration notice indicating backend/API setup is required.
+ * Strong Client-Side Validation & PHP Backend Integration
  */
 function initFormValidation() {
   const forms = document.querySelectorAll('.needs-validation-fx');
+  if (!forms.length) return;
+
+  const validateField = (input) => {
+    const nameAttr = input.getAttribute('name') || '';
+    const val = input.value.trim();
+
+    if (nameAttr === 'name' || input.id.toLowerCase().includes('name')) {
+      if (!/^[a-zA-Z\s.'-]{2,80}$/.test(val)) {
+        input.setCustomValidity('Please enter a valid full name (2–80 letters only).');
+        return false;
+      }
+      input.setCustomValidity('');
+      return true;
+    }
+
+    if (input.type === 'tel' || nameAttr === 'phone') {
+      let digits = val.replace(/\D/g, '');
+      if (digits.length === 12 && digits.startsWith('91')) digits = digits.slice(2);
+      else if (digits.length === 11 && digits.startsWith('0')) digits = digits.slice(1);
+
+      if (!/^[6-9]\d{9}$/.test(digits) || /^(\d)\1{9}$/.test(digits)) {
+        input.setCustomValidity('Please enter a valid 10-digit mobile number starting with 6–9.');
+        return false;
+      }
+      input.setCustomValidity('');
+      return true;
+    }
+
+    if (input.type === 'email' || nameAttr === 'email') {
+      if (val === '' && !input.required) {
+        input.setCustomValidity('');
+        return true;
+      }
+      if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(val)) {
+        input.setCustomValidity('Please enter a valid email address.');
+        return false;
+      }
+      input.setCustomValidity('');
+      return true;
+    }
+
+    input.setCustomValidity('');
+    return input.checkValidity();
+  };
+
   forms.forEach((form) => {
-    form.addEventListener('submit', (event) => {
+    const inputs = form.querySelectorAll('input:not([type="hidden"]), select, textarea');
+    inputs.forEach((el) => {
+      el.addEventListener('input', () => validateField(el));
+      el.addEventListener('change', () => validateField(el));
+    });
+
+    form.addEventListener('submit', async (event) => {
       event.preventDefault();
       event.stopPropagation();
 
-      const phoneInput = form.querySelector('input[type="tel"]');
-      if (phoneInput) {
-        const digits = phoneInput.value.replace(/\D/g, '');
-        if (digits.length < 10) {
-          phoneInput.setCustomValidity('Please enter a valid 10-digit phone number.');
-        } else {
-          phoneInput.setCustomValidity('');
-        }
-      }
-
+      inputs.forEach((el) => validateField(el));
       form.classList.add('was-validated');
 
-      if (form.checkValidity()) {
-        const noticeBox = form.querySelector('.form-integration-notice');
-        if (noticeBox) {
-          noticeBox.classList.remove('d-none');
-          noticeBox.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
-        }
+      if (!form.checkValidity()) return;
+
+      const noticeBox = form.querySelector('.form-integration-notice');
+      const formData = new FormData(form);
+      const actionUrl = form.getAttribute('action');
+
+      const nameVal = (formData.get('name') || '').toString().trim();
+      const phoneVal = (formData.get('phone') || '').toString().trim();
+      const emailVal = (formData.get('email') || '').toString().trim();
+      const serviceVal = (formData.get('service') || '').toString().trim();
+      const messageVal = (formData.get('message') || '').toString().trim();
+      const formType = (formData.get('form_type') || 'contact').toString().trim();
+
+      const lines = [
+        formType === 'callback'
+          ? 'Hello Friends X-Ray Centre, please call me back:'
+          : 'Hello Friends X-Ray Centre, I have a diagnostic enquiry:',
+        `Name: ${nameVal}`,
+        `Phone: ${phoneVal}`
+      ];
+      if (emailVal) lines.push(`Email: ${emailVal}`);
+      if (serviceVal) lines.push(`Service: ${serviceVal}`);
+      if (messageVal) lines.push(`Message: ${messageVal}`);
+
+      const waUrl = `https://wa.me/919810533520?text=${encodeURIComponent(lines.join('\n'))}`;
+
+      // Save enquiry to PHP backend without blocking the synchronous WhatsApp redirect
+      if (actionUrl) {
+        fetch(actionUrl, {
+          method: 'POST',
+          body: formData,
+          keepalive: true
+        }).catch(() => {});
       }
+
+      if (noticeBox) {
+        noticeBox.className = 'alert alert-success mt-3 mb-0 form-integration-notice';
+        noticeBox.innerHTML = `Redirecting to WhatsApp... If it does not open automatically, <a href="${waUrl}" target="_blank" rel="noopener noreferrer" class="alert-link">click here to send on WhatsApp</a>.`;
+        noticeBox.classList.remove('d-none');
+      }
+
+      const waWin = window.open(waUrl, '_blank');
+      if (waWin) {
+        waWin.opener = null;
+      } else {
+        window.location.href = waUrl;
+      }
+
+      form.reset();
+      form.classList.remove('was-validated');
     });
   });
 }

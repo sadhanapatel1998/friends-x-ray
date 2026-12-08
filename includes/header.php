@@ -1,3 +1,18 @@
+<?php
+$activeFile = basename($_SERVER['PHP_SELF'] ?? 'index.php');
+$serviceFiles = [
+    'services.php',
+    'x-ray.php',
+    'ultrasound.php',
+    'ct-scan.php',
+    'mri.php',
+    'pathology.php',
+    'ecg.php',
+    'digital-imaging.php',
+    'health-checkups.php',
+];
+$isServiceActive = in_array($activeFile, $serviceFiles, true);
+?>
   <!-- Sticky Overlay Header (Transparent over Hero, Solid White when Sticky) -->
   <header id="siteHeader" class="site-header header-friends-overlay">
     <nav class="navbar navbar-expand-xl py-2">
@@ -21,29 +36,29 @@
           <div class="offcanvas-body d-flex flex-column flex-xl-row align-items-xl-center justify-content-xl-between pt-2 pt-xl-0">
             <div class="friends-nav-pill mx-xl-auto mb-3 mb-xl-0">
               <ul class="navbar-nav">
-                <li class="nav-item"><a class="nav-link active" href="index.php">Home</a></li>
-                <li class="nav-item"><a class="nav-link" href="about.php">About Us</a></li>
+                <li class="nav-item"><a class="nav-link <?= $activeFile === 'index.php' ? 'active' : ''; ?>" href="index.php">Home</a></li>
+                <li class="nav-item"><a class="nav-link <?= $activeFile === 'about.php' ? 'active' : ''; ?>" href="about.php">About Us</a></li>
                 <li class="nav-item dropdown">
-                  <a class="nav-link dropdown-toggle d-flex align-items-center justify-content-between" href="services.php" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                  <a class="nav-link dropdown-toggle d-flex align-items-center justify-content-between <?= $isServiceActive ? 'active' : ''; ?>" href="services.php" role="button" data-bs-toggle="dropdown" aria-expanded="false">
                     <span>Services</span>
                     <span class="mobile-plus-box d-xl-none"><i class="bi bi-plus"></i></span>
                   </a>
                   <ul class="dropdown-menu">
-                    <li><a class="dropdown-item fw-semibold" href="services.php">All Services</a></li>
+                    <li><a class="dropdown-item fw-semibold <?= $activeFile === 'services.php' ? 'active' : ''; ?>" href="services.php">All Services</a></li>
                     <li><hr class="dropdown-divider"></li>
-                    <li><a class="dropdown-item" href="x-ray.php">X-Ray</a></li>
-                    <li><a class="dropdown-item" href="ultrasound.php">Ultrasound</a></li>
-                    <li><a class="dropdown-item" href="ct-scan.php">CT Scan</a></li>
-                    <li><a class="dropdown-item" href="mri.php">MRI</a></li>
-                    <li><a class="dropdown-item" href="pathology.php">Pathology</a></li>
-                    <li><a class="dropdown-item" href="ecg.php">ECG</a></li>
-                    <li><a class="dropdown-item" href="digital-imaging.php">Digital Imaging</a></li>
-                    <li><a class="dropdown-item" href="health-checkups.php">Health Checkups</a></li>
+                    <li><a class="dropdown-item <?= $activeFile === 'x-ray.php' ? 'active' : ''; ?>" href="x-ray.php">X-Ray</a></li>
+                    <li><a class="dropdown-item <?= $activeFile === 'ultrasound.php' ? 'active' : ''; ?>" href="ultrasound.php">Ultrasound</a></li>
+                    <li><a class="dropdown-item <?= $activeFile === 'ct-scan.php' ? 'active' : ''; ?>" href="ct-scan.php">CT Scan</a></li>
+                    <li><a class="dropdown-item <?= $activeFile === 'mri.php' ? 'active' : ''; ?>" href="mri.php">MRI</a></li>
+                    <li><a class="dropdown-item <?= $activeFile === 'pathology.php' ? 'active' : ''; ?>" href="pathology.php">Pathology</a></li>
+                    <li><a class="dropdown-item <?= $activeFile === 'ecg.php' ? 'active' : ''; ?>" href="ecg.php">ECG</a></li>
+                    <li><a class="dropdown-item <?= $activeFile === 'digital-imaging.php' ? 'active' : ''; ?>" href="digital-imaging.php">Digital Imaging</a></li>
+                    <li><a class="dropdown-item <?= $activeFile === 'health-checkups.php' ? 'active' : ''; ?>" href="health-checkups.php">Health Checkups</a></li>
                   </ul>
                 </li>
-                <li class="nav-item"><a class="nav-link" href="accreditations.php">Accreditations</a></li>
-                <li class="nav-item"><a class="nav-link" href="gallery.php">Gallery</a></li>
-                <li class="nav-item"><a class="nav-link" href="contact.php">Contact</a></li>
+                <li class="nav-item"><a class="nav-link <?= $activeFile === 'accreditations.php' ? 'active' : ''; ?>" href="accreditations.php">Accreditations</a></li>
+                <li class="nav-item"><a class="nav-link <?= $activeFile === 'gallery.php' ? 'active' : ''; ?>" href="gallery.php">Gallery</a></li>
+                <li class="nav-item"><a class="nav-link <?= $activeFile === 'contact.php' ? 'active' : ''; ?>" href="contact.php">Contact</a></li>
               </ul>
             </div>
 

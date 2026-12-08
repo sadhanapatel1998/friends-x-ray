@@ -29,7 +29,7 @@ ob_start();
     <section id="about" class="section-pad">
         <div class="container">
             <div class="row align-items-center g-5">
-                <div class="col-lg-5" data-aos="fade-right">
+                <div class="col-lg-5 order-2 order-lg-1" data-aos="fade-right">
                     <div class="friends-about-photo-wrap">
                         <img src="assets/images/about/about-centre.jpg"
                             onerror="this.onerror=null;this.src='assets/images/placeholder-medical.svg';"
@@ -37,7 +37,7 @@ ob_start();
                     </div>
                 </div>
 
-                <div class="col-lg-7" data-aos="fade-left">
+                <div class="col-lg-7 order-1 order-lg-2" data-aos="fade-left">
                     <span class="friends-eyebrow"><i class="bi bi-hospital-fill"></i> About Us</span>
                     <h2 class="section-title">Where Quality Diagnostics Meet Compassionate Care</h2>
                     <p class="mb-3">
