@@ -1,16 +1,18 @@
-  <!-- Emron-Style Dark Navy Footer -->
+  <!-- Friends Dark Navy Footer -->
   <footer class="site-footer">
     <div class="container">
       <div class="row g-4">
         <div class="col-lg-4">
           <div class="d-flex align-items-center gap-3 mb-3">
-            <span class="brand-icon-wrap" aria-hidden="true">
+            <!-- <span class="brand-icon-wrap" aria-hidden="true">
               <i class="fa-solid fa-x-ray fs-5"></i>
             </span>
             <div>
               <h5 class="mb-0">Friends X-Ray Centre</h5>
               <small style="color: var(--fx-teal-bright);">Diagnostics &amp; Imaging</small>
-            </div>
+            </div> -->
+
+            <img src="assets/images/logo/logo-white.png" alt="Friends X-Ray Centre Logo" class="img-fluid" style="max-width: 150px;">
           </div>
           <p class="small">
             Committed to dependable diagnostic and imaging services with a focus on quality, accuracy, and compassionate patient care in Shakurpur, New Delhi.
@@ -53,7 +55,7 @@
 
       <div class="footer-bottom d-flex flex-wrap justify-content-between align-items-center gap-2">
         <span>&copy; 2026 Friends X-Ray Centre – Diagnostics &amp; Imaging. All rights reserved.</span>
-        <a href="https://www.google.com/maps/search/?api=1&query=Yadav+Market+WZ+2+Road+No+43+Shakurpur+Village+New+Delhi+110034" target="_blank" rel="noopener noreferrer" class="text-info">View on Google Maps</a>
+        <a href="https://maps.app.goo.gl/jcSJt1uU1KSKoaPr5" target="_blank" rel="noopener noreferrer" class="text-info">View on Google Maps</a>
       </div>
     </div>
   </footer>

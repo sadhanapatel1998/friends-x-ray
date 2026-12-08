@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80" role="img" aria-label="Verified Patient Avatar">
+  <circle cx="40" cy="40" r="40" fill="#EAF1F8"/>
+  <circle cx="40" cy="31" r="13" fill="#1976B9" opacity="0.85"/>
+  <path d="M16 68c3-13 13-20 24-20s21 7 24 20" fill="#102D50" opacity="0.85"/>
+</svg>

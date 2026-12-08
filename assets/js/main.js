@@ -149,7 +149,7 @@ function initSwiperCarousels() {
  * Typewriter + Delete Rotating Hero Headings
  */
 function initHeroTypedTitle() {
-  const titleEl = document.querySelector('.emron-hero-title[data-typed-headings]');
+  const titleEl = document.querySelector('.friends-hero-title[data-typed-headings]');
   if (!titleEl) return;
 
   const textEl = titleEl.querySelector('.hero-typed-text');

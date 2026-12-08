@@ -1,6 +1,6 @@
 /* ==========================================================================
    Friends X-Ray Centre – Diagnostics & Imaging
-   Exact Emron-Inspired Healthcare UI Stylesheet
+   Exact Friends-Inspired Healthcare UI Stylesheet
    ========================================================================== */
 
 :root {
@@ -41,7 +41,7 @@
 
 html {
   scroll-behavior: smooth;
-  overflow-x: hidden;
+  overflow-x: clip;
 }
 
 body {
@@ -50,14 +50,19 @@ body {
   background-color: var(--fx-white);
   line-height: 1.65;
   font-size: 15.5px;
-  overflow-x: hidden;
+  overflow-x: clip;
   -webkit-font-smoothing: antialiased;
 }
 
-h1, h2, h3, h4, h5, h6 {
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
   font-family: var(--fx-font-heading);
   color: var(--fx-navy);
-  font-weight: 800;
+  font-weight: 700;
   line-height: 1.22;
   letter-spacing: -0.02em;
 }
@@ -84,16 +89,18 @@ img {
 }
 
 .section-pad {
-  padding: 88px 0;
+  padding: 70px 0;
 }
 
 .bg-light-fx {
   background-color: var(--fx-light);
 }
 
-/* Emron Eyebrow & Titles */
-.emron-eyebrow {
-  display: inline-block;
+/* Friends Eyebrow & Titles */
+.friends-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
   font-family: var(--fx-font-heading);
   font-size: 0.75rem;
   font-weight: 600;
@@ -107,7 +114,7 @@ img {
   font-size: clamp(1.8rem, 3vw, 2.55rem);
   font-weight: 800;
   color: var(--fx-navy);
-  margin-bottom: 14px;
+  margin-bottom: 10px;
 }
 
 .section-subtitle {
@@ -116,7 +123,7 @@ img {
   max-width: 620px;
 }
 
-/* Emron Pill Buttons */
+/* Friends Pill Buttons */
 .btn-fx {
   display: inline-flex;
   align-items: center;
@@ -178,7 +185,7 @@ img {
 }
 
 /* ==========================================================================
-   Emron Header Overlay + Pill Nav + Sticky State
+   Friends Header Overlay + Pill Nav + Sticky State
    ========================================================================== */
 .top-bar {
   background-color: var(--fx-navy);
@@ -205,7 +212,7 @@ img {
   color: var(--fx-teal-bright);
 }
 
-header .header-logo{
+header .header-logo {
   width: 112px;
 }
 
@@ -217,7 +224,7 @@ header .header-logo{
   position: relative;
 }
 
-.site-header.header-emron-overlay {
+.site-header.header-friends-overlay {
   position: absolute;
   top: 0;
   left: 0;
@@ -227,40 +234,40 @@ header .header-logo{
   padding-top: 10px;
 }
 
-.site-header.header-emron-overlay:not(.is-sticky) .navbar-brand-fx .header-logo {
+.site-header.header-friends-overlay:not(.is-sticky) .navbar-brand-fx .header-logo {
   filter: brightness(0) invert(1);
 }
 
-.site-header.header-emron-overlay:not(.is-sticky) .header-phone-link {
+.site-header.header-friends-overlay:not(.is-sticky) .header-phone-link {
   color: var(--fx-white);
 }
 
-.site-header.header-emron-overlay:not(.is-sticky) .emron-nav-pill {
+.site-header.header-friends-overlay:not(.is-sticky) .friends-nav-pill {
   background: rgba(255, 255, 255, 0.16);
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
   border: 1px solid rgba(255, 255, 255, 0.22);
   border-radius: var(--fx-radius-pill);
-    padding: 5px 7px;
+  padding: 5px 7px;
 }
 
-.site-header.header-emron-overlay:not(.is-sticky) .navbar-nav .nav-link {
+.site-header.header-friends-overlay:not(.is-sticky) .navbar-nav .nav-link {
   color: var(--fx-white);
 }
 
-.site-header.header-emron-overlay:not(.is-sticky) .navbar-nav .nav-link:hover,
-.site-header.header-emron-overlay:not(.is-sticky) .navbar-nav .nav-link.show {
+.site-header.header-friends-overlay:not(.is-sticky) .navbar-nav .nav-link:hover,
+.site-header.header-friends-overlay:not(.is-sticky) .navbar-nav .nav-link.show {
   background: rgba(255, 255, 255, 0.18);
   color: var(--fx-white);
 }
 
-.site-header.header-emron-overlay:not(.is-sticky) .navbar-nav .nav-link.active {
+.site-header.header-friends-overlay:not(.is-sticky) .navbar-nav .nav-link.active {
   background-color: var(--fx-white);
   color: var(--fx-navy);
   font-weight: 600;
 }
 
-.emron-mobile-toggle {
+.friends-mobile-toggle {
   width: 44px;
   height: 44px;
   border-radius: 50%;
@@ -338,20 +345,20 @@ header .header-logo{
 }
 
 .navbar-nav .nav-link {
-    font-family: var(--fx-font-heading);
-    font-weight: 600;
-    font-size: 16px;
-    color: var(--fx-dark);
-    padding: 5px 15px 4px !important;
-    border-radius: var(--fx-radius-pill);
-    white-space: nowrap;
+  font-family: var(--fx-font-heading);
+  font-weight: 600;
+  font-size: 16px;
+  color: var(--fx-dark);
+  padding: 5px 15px 4px !important;
+  border-radius: var(--fx-radius-pill);
+  white-space: nowrap;
 }
 
 .navbar-nav .nav-link:hover,
 .navbar-nav .nav-link.active,
 .navbar-nav .nav-link.show {
   color: var(--fx-teal);
-  background-color: rgba(29, 155, 140, 0.08);
+  background-color: rgb(239 246 251);
 }
 
 .navbar-nav .dropdown-menu {
@@ -365,8 +372,8 @@ header .header-logo{
 
 .navbar-nav .dropdown-item {
   font-family: var(--fx-font-heading);
-  font-size: 0.86rem;
-  font-weight: 500;
+  font-size: 15px;
+  font-weight: 600;
   color: var(--fx-dark);
   border-radius: 8px;
   padding: 8px 14px;
@@ -389,7 +396,7 @@ header .header-logo{
     width: auto;
   }
 
-  .navbar-nav .dropdown:hover > .dropdown-menu {
+  .navbar-nav .dropdown:hover>.dropdown-menu {
     display: block;
     margin-top: 0;
   }
@@ -400,23 +407,23 @@ header .header-logo{
   align-items: center;
   gap: 6px;
   font-weight: 600;
-    font-size: 1.1rem;
+  font-size: 1.1rem;
   color: var(--fx-navy);
   white-space: nowrap;
 }
 
 .site-header .btn-fx {
   padding: 9px 18px;
-    font-size: 1rem;
+  font-size: 1rem;
   min-height: 40px;
   white-space: nowrap;
 }
 
 /* ==========================================================================
-   Emron Reference Hero Section (index.php)
+   Friends Reference Hero Section (index.php)
    ========================================================================== */
 
-.emron-ref-hero {
+.friends-ref-hero {
   position: relative;
   min-height: 680px;
   display: flex;
@@ -428,19 +435,19 @@ header .header-logo{
   overflow: hidden;
 }
 
-.emron-ref-hero-overlay {
+.friends-ref-hero-overlay {
   position: absolute;
   inset: 0;
   background: linear-gradient(90deg, rgba(9, 28, 50, 0.78) 0%, rgba(16, 45, 80, 0.42) 55%, rgba(9, 28, 50, 0.65) 100%);
   z-index: 1;
 }
 
-.emron-ref-hero .container {
+.friends-ref-hero .container {
   position: relative;
   z-index: 2;
 }
 
-.emron-hero-kicker {
+.friends-hero-kicker {
   display: inline-block;
   font-family: var(--fx-font-heading);
   font-size: 0.85rem;
@@ -450,7 +457,7 @@ header .header-logo{
   letter-spacing: 0.03em;
 }
 
-.emron-ref-hero .emron-hero-title {
+.friends-ref-hero .friends-hero-title {
   min-height: 2.35em;
 }
 
@@ -465,11 +472,18 @@ header .header-logo{
 }
 
 @keyframes heroCursorBlink {
-  0%, 100% { opacity: 1; }
-  50% { opacity: 0; }
+
+  0%,
+  100% {
+    opacity: 1;
+  }
+
+  50% {
+    opacity: 0;
+  }
 }
 
-.emron-hero-link {
+.friends-hero-link {
   display: inline-flex;
   align-items: center;
   gap: 6px;
@@ -481,7 +495,7 @@ header .header-logo{
   padding-bottom: 3px;
 }
 
-.emron-hero-link:hover {
+.friends-hero-link:hover {
   color: var(--fx-teal-bright);
   border-bottom-color: var(--fx-teal-bright);
 }
@@ -501,7 +515,8 @@ header .header-logo{
   background-color: var(--fx-white);
   color: var(--fx-navy);
   font-family: var(--fx-font-heading);
-  font-size: 0.8rem;
+  font-size: 13.5px;
+  font-style: italic;
   font-weight: 600;
   padding: 7px 16px;
   border-radius: var(--fx-radius-pill);
@@ -554,7 +569,7 @@ header .header-logo{
 }
 
 @media (max-width: 1199.98px) {
-  .offcanvas-fx .emron-nav-pill {
+  .offcanvas-fx .friends-nav-pill {
     background: transparent !important;
     border: none !important;
     padding: 0 !important;
@@ -578,20 +593,20 @@ header .header-logo{
 }
 
 @media (max-width: 991.98px) {
-  .emron-ref-hero {
+  .friends-ref-hero {
     min-height: 540px;
     padding: 104px 0 56px;
   }
 
-  .emron-ref-hero-overlay {
+  .friends-ref-hero-overlay {
     background: linear-gradient(180deg, rgba(9, 28, 50, 0.52) 0%, rgba(9, 28, 50, 0.84) 100%);
   }
 }
 
 /* ==========================================================================
-   Emron Full-Width Hero Banner with Image Slider
+   Friends Full-Width Hero Banner with Image Slider
    ========================================================================== */
-.emron-hero {
+.friends-hero {
   position: relative;
   min-height: 550px;
   display: flex;
@@ -631,7 +646,7 @@ header .header-logo{
   pointer-events: none;
 }
 
-.emron-hero .container {
+.friends-hero .container {
   position: relative;
   z-index: 2;
 }
@@ -682,12 +697,12 @@ header .header-logo{
   border-color: var(--fx-teal);
 }
 
-.emron-hero .container {
+.friends-hero .container {
   position: relative;
   z-index: 2;
 }
 
-.emron-hero-title {
+.friends-hero-title {
   font-size: clamp(2.25rem, 4.4vw, 3.6rem);
   font-weight: 800;
   color: var(--fx-white);
@@ -695,7 +710,7 @@ header .header-logo{
   margin-bottom: 18px;
 }
 
-.emron-hero-desc {
+.friends-hero-desc {
   color: rgba(255, 255, 255, 0.88);
   font-size: 1.08rem;
   max-width: 520px;
@@ -809,27 +824,32 @@ header .header-logo{
 }
 
 @keyframes marqueeScroll {
-  0% { transform: translateX(0); }
-  100% { transform: translateX(-50%); }
+  0% {
+    transform: translateX(0);
+  }
+
+  100% {
+    transform: translateX(-50%);
+  }
 }
 
 /* ==========================================================================
-   Emron About Section + Highlight Strip
+   Friends About Section + Highlight Strip
    ========================================================================== */
-.emron-about-photo-wrap {
+.friends-about-photo-wrap {
   position: relative;
   border-radius: var(--fx-radius-lg);
   overflow: hidden;
   box-shadow: var(--fx-shadow-md);
 }
 
-.emron-about-photo-wrap img {
+.friends-about-photo-wrap img {
   width: 100%;
   aspect-ratio: 4 / 4.2;
   object-fit: cover;
 }
 
-.emron-about-pill {
+.friends-about-pill {
   position: absolute;
   bottom: 18px;
   left: 18px;
@@ -846,11 +866,11 @@ header .header-logo{
   color: var(--fx-navy);
 }
 
-.emron-about-pill i {
+.friends-about-pill i {
   color: var(--fx-teal);
 }
 
-.emron-info-strip {
+.friends-info-strip {
   display: flex;
   align-items: flex-start;
   gap: 14px;
@@ -859,68 +879,289 @@ header .header-logo{
   margin-bottom: 14px;
 }
 
-.emron-info-strip.tint-blue {
+.friends-info-strip.tint-blue {
   background-color: #EFF6FB;
 }
 
-.emron-info-strip.tint-warm {
-  background-color: #FBF7F0;
+.friends-info-strip.tint-warm {
+  background-color: #edf7f6;
 }
 
-.emron-info-strip-icon {
-  width: 40px;
-  height: 40px;
+.friends-info-strip-icon {
+  width: 50px;
+  height: 50px;
   border-radius: 10px;
   background-color: var(--fx-white);
   color: var(--fx-teal);
   display: flex;
   align-items: center;
   justify-content: center;
-  font-size: 1.15rem;
+  font-size: 1.7rem;
   flex-shrink: 0;
   box-shadow: var(--fx-shadow-sm);
 }
 
-.emron-info-strip h4 {
-  font-size: 0.98rem;
+.friends-info-strip h4 {
+  font-size: 1.2rem;
   margin-bottom: 3px;
 }
 
-.emron-info-strip p {
-  font-size: 0.86rem;
+.friends-info-strip p {
+  font-size: 15.5px;
   margin-bottom: 0;
 }
 
 .about-stat-bar {
-  border-top: 1px solid var(--fx-border);
-  padding-top: 40px;
   margin-top: 56px;
 }
 
+.about-trust-dock {
+  position: relative;
+  background: linear-gradient(135deg, #010d2e 0%, #0b265e 60%, #0f5ed2 100%);
+  border-radius: 22px;
+  padding: 22px 24px;
+  box-shadow: 0 20px 50px rgba(1, 13, 46, 0.16);
+  overflow: hidden;
+}
+
+.about-trust-dock::after {
+  content: "";
+  position: absolute;
+  top: -60px;
+  right: -60px;
+  width: 220px;
+  height: 220px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(255, 255, 255, 0.14) 0%, rgba(255, 255, 255, 0) 70%);
+  pointer-events: none;
+}
+
 .about-stat-item {
-  text-align: center;
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 14px 18px;
+  border-radius: 14px;
+  transition: var(--fx-transition);
+}
+
+@media (min-width: 992px) {
+  .about-trust-dock .col-lg-3:not(:last-child) .about-stat-item::after {
+    content: "";
+    position: absolute;
+    right: 0;
+    top: 18%;
+    bottom: 18%;
+    width: 1px;
+    background: rgba(255, 255, 255, 0.16);
+  }
+}
+
+.about-stat-item:hover {
+  background: rgba(255, 255, 255, 0.1);
+  transform: translateY(-2px);
+}
+
+.about-stat-icon {
+  width: 60px;
+  height: 60px;
+  border-radius: 13px;
+  background: rgba(255, 255, 255, 0.14);
+  border: 1px solid rgb(255 255 255 / 75%);
+  color: var(--fx-white);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.3rem;
+  flex-shrink: 0;
+  transition: var(--fx-transition);
+}
+
+
+.about-stat-icon svg {
+  display: block;
+  width: 44px;
+  height: 44px;
+}
+
+.about-stat-item:hover .about-stat-icon {
+  background-color: var(--fx-white);
+  color: var(--fx-navy);
 }
 
 .about-stat-value {
   font-family: var(--fx-font-heading);
-  font-size: clamp(1.65rem, 2.5vw, 2.2rem);
+  font-size: 28px;
   font-weight: 800;
+  color: var(--fx-white);
+  line-height: 1.15;
+  letter-spacing: 0.01em;
+}
+
+.about-stat-label {
+  font-size: 14px;
+  font-weight: 500;
+  color: rgba(255, 255, 255, 0.78);
+  margin-top: 2px;
+}
+
+/* ==========================================================================
+   Vision, Mission & Activities 3-Column Bar (about.php)
+   ========================================================================== */
+.vma-bar {
+  border-radius: var(--fx-radius-lg);
+  overflow: hidden;
+  background-color: #F5F7FA;
+  border: 1px solid var(--fx-border);
+  box-shadow: var(--fx-shadow-sm);
+}
+
+.vma-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 18px;
+  padding: 36px 28px;
+  height: 100%;
+  background-color: #F5F7FA;
+  transition: var(--fx-transition);
+}
+
+.vma-card.is-featured {
+  background-color: var(--fx-teal);
+  color: var(--fx-white);
+}
+
+.vma-card h3 {
+  font-size: 1.4rem;
+  margin-bottom: 10px;
   color: var(--fx-navy);
+}
+
+.vma-card p {
+  font-size: 15px;
+  line-height: 1.65;
+  margin-bottom: 0;
+  color: var(--fx-muted);
+}
+
+.vma-card.is-featured h3 {
+  color: var(--fx-white);
+}
+
+.vma-card.is-featured p {
+  color: rgba(255, 255, 255, 0.92);
+}
+
+.vma-icon {
+  width: 53px;
+  height: 53px;
+  flex-shrink: 0;
+  color: var(--fx-navy);
+}
+
+.vma-card.is-featured .vma-icon {
+  color: var(--fx-white);
+}
+
+.vma-icon svg {
+  width: 100%;
+  height: 100%;
+}
+
+/* ==========================================================================
+   About Page Counter Dock (about.php)
+   ========================================================================== */
+.about-counter-dock {
+  position: relative;
+  background: linear-gradient(135deg, #010d2e 0%, #0b265e 60%, #0f5ed2 100%);
+  border-radius: 22px;
+  padding: 40px 28px;
+  box-shadow: 0 20px 50px rgba(1, 13, 46, 0.16);
+  overflow: hidden;
+}
+
+.about-counter-dock::after {
+  content: "";
+  position: absolute;
+  top: -70px;
+  right: -70px;
+  width: 240px;
+  height: 240px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(255, 255, 255, 0.14) 0%, rgba(255, 255, 255, 0) 70%);
+  pointer-events: none;
+}
+
+.counter-box {
+  position: relative;
+  text-align: center;
+  padding: 16px 12px;
+  border-radius: 16px;
+  transition: var(--fx-transition);
+}
+
+@media (min-width: 992px) {
+  .about-counter-dock .col-lg-3:not(:last-child) .counter-box::after {
+    content: "";
+    position: absolute;
+    right: -12px;
+    top: 15%;
+    bottom: 15%;
+    width: 1px;
+    background: rgba(255, 255, 255, 0.16);
+  }
+}
+
+.counter-box:hover {
+  background: rgba(255, 255, 255, 0.08);
+  transform: translateY(-3px);
+}
+
+.counter-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.14);
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  color: var(--fx-white);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.25rem;
+  margin-bottom: 14px;
+}
+
+.counter-number {
+  font-family: var(--fx-font-heading);
+  font-size: clamp(2rem, 3vw, 3rem);
+  font-weight: 700;
+  color: var(--fx-white);
   line-height: 1.1;
   margin-bottom: 6px;
 }
 
-.about-stat-value.is-teal {
-  color: var(--fx-teal);
+.counter-suffix {
+  color: #F59E0B;
+  font-size: 0.85em;
 }
 
-.about-stat-label {
+.counter-label {
+  font-family: var(--fx-font-heading);
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: var(--fx-white);
+}
+
+.counter-note {
+  display: block;
   font-size: 0.85rem;
-  color: var(--fx-muted);
+  color: rgba(255, 255, 255, 0.72);
+  margin-top: 2px;
 }
 
 /* ==========================================================================
-   Emron 3-Column Split Vision / Why Choose Us Row
+   Friends 3-Column Split Vision / Why Choose Us Row
    ========================================================================== */
 .vision-photo-card {
   position: relative;
@@ -938,7 +1179,7 @@ header .header-logo{
 }
 
 .vision-side-card {
-  background-color: var(--fx-light-card);
+  background-color: var(--fx-navy-deep);
   border: 1px solid var(--fx-border);
   border-radius: var(--fx-radius-lg);
   padding: 28px;
@@ -948,12 +1189,22 @@ header .header-logo{
   justify-content: space-between;
 }
 
+.vision-side-card h3 {
+  color: #fff;
+  font-weight: 700;
+}
+
+.vision-side-card p {
+  font-size: 15.5px;
+  color: var(--fx-light);
+}
+
 /* ==========================================================================
-   Emron Service Cards (With Featured Teal Card!)
+   Friends Service Cards (With Featured Teal Card!)
    ========================================================================== */
 .service-card {
-  background-color: var(--fx-light-card);
-  border: 1px solid var(--fx-border);
+  border: 1px solid #d1e3ff;
+  background-color: #fff;
   border-radius: var(--fx-radius-lg);
   padding: 28px 24px;
   height: 100%;
@@ -965,7 +1216,13 @@ header .header-logo{
 .service-card:hover {
   transform: translateY(-5px);
   box-shadow: var(--fx-shadow-md);
-  background-color: var(--fx-white);
+  background-color: var(--fx-teal);
+}
+
+.service-card:hover h3,
+.service-card:hover p,
+.service-card:hover .service-read-more {
+  color: var(--fx-white);
 }
 
 .service-card.is-featured {
@@ -982,21 +1239,22 @@ header .header-logo{
 }
 
 .service-icon-box {
-  width: 48px;
-  height: 48px;
+  width: 85px;
+  height: 85px;
   border-radius: 12px;
-  background-color: var(--fx-white);
+  background-color: #f0f7ff;
   color: var(--fx-teal);
+  border: 1px solid #0f5fd5;
   display: flex;
   align-items: center;
   justify-content: center;
-  font-size: 1.35rem;
+  font-size: 2.35rem;
   margin-bottom: 18px;
   box-shadow: var(--fx-shadow-sm);
 }
 
 .service-card.is-featured .service-icon-box {
-  background-color: rgba(255, 255, 255, 0.2);
+  background-color: rgb(240 247 255);
   color: var(--fx-white);
   box-shadow: none;
 }
@@ -1031,67 +1289,165 @@ header .header-logo{
   gap: 6px;
   font-family: var(--fx-font-heading);
   font-weight: 600;
-  font-size: 0.88rem;
-  color: var(--fx-navy);
+  font-size: 16px;
+  color: #0f5ed2;
 }
 
 .service-read-more:hover {
   gap: 10px;
+  color: var(--fx-white);
+}
+
+.service-icon-box {
+  color: #011B5C;
+}
+
+.service-icon-box svg {
+  width: 60px;
+  height: 60px;
+  transition: color 0.3s ease;
+  color: #0f5fd5;
+}
+
+.service-card:hover .service-icon-box,
+.service-card.is-featured .service-icon-box {
+  color: #FFFFFF;
 }
 
 /* ==========================================================================
-   Emron Bento Grid + Accordion (Why Choose Us)
+   Friends Bento Grid + Minimalist Accordion (Why Choose Us)
    ========================================================================== */
-.bento-tile-card {
-  background-color: var(--fx-light-card);
-  border: 1px solid var(--fx-border);
+.why-tall-photo {
+  position: relative;
   border-radius: var(--fx-radius-lg);
-  padding: 24px;
+  overflow: hidden;
   height: 100%;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-}
-
-.bento-tile-img {
-  border-radius: var(--fx-radius-lg);
-  width: 100%;
-  height: 100%;
-  min-height: 210px;
-  object-fit: cover;
+  min-height: 440px;
   box-shadow: var(--fx-shadow-sm);
 }
 
-.emron-accordion .accordion-item {
-  border: none;
-  border-bottom: 1px solid var(--fx-border);
-  background: transparent;
+.why-tall-photo img,
+.why-bottom-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
 }
 
-.emron-accordion .accordion-button {
-  font-family: var(--fx-font-heading);
+.why-tall-photo:hover img,
+.why-bottom-photo:hover img {
+  transform: scale(1.04);
+}
+
+.why-play-badge {
+  position: absolute;
+  bottom: 18px;
+  left: 18px;
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  background-color: var(--fx-white);
+  color: var(--fx-teal);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.45rem;
+  box-shadow: 0 0 0 6px rgba(255, 255, 255, 0.3);
+  transition: var(--fx-transition);
+}
+
+.why-play-badge:hover {
+  background-color: var(--fx-teal);
+  color: var(--fx-white);
+}
+
+.why-cta-card {
+  background-color: var(--fx-white);
+  border: 1px solid var(--fx-border);
+  border-radius: var(--fx-radius-lg);
+  padding: 24px 22px;
+  box-shadow: var(--fx-shadow-sm);
+}
+
+.why-cta-card h3 {
+  font-size: 1.25rem;
+  margin-bottom: 10px;
+}
+
+.why-cta-card p {
+  font-size: 0.9rem;
+  margin-bottom: 16px;
+}
+
+.why-phone-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
   font-weight: 600;
   font-size: 1rem;
   color: var(--fx-navy);
-  background: transparent;
-  padding: 16px 4px;
-  box-shadow: none;
 }
 
-.emron-accordion .accordion-button:not(.collapsed) {
+.why-phone-link:hover {
   color: var(--fx-teal);
 }
 
-.emron-accordion .accordion-body {
-  padding: 0 4px 16px;
+.why-bottom-photo {
+  border-radius: var(--fx-radius-lg);
+  overflow: hidden;
+  min-height: 210px;
+  box-shadow: var(--fx-shadow-sm);
+}
+
+.friends-accordion .accordion-item {
+  border: none;
+  border-bottom: 1px solid var(--fx-border);
+  border-radius: 0 !important;
+  background: transparent;
+}
+
+.friends-accordion .accordion-button {
+  font-family: var(--fx-font-heading);
+  font-weight: 600;
+  font-size: 18px;
+  color: var(--fx-navy);
+  background: transparent;
+  padding: 18px 4px;
+  box-shadow: none;
+}
+
+.friends-accordion .accordion-button:not(.collapsed) {
+  color: var(--fx-teal);
+}
+
+.friends-accordion .accordion-button::after {
+  background-image: none;
+  content: "+";
+  width: auto;
+  height: auto;
+  font-size: 2.2rem;
+  font-weight: 400;
+  line-height: 1;
+  color: var(--fx-navy);
+  transform: none;
+}
+
+.friends-accordion .accordion-button:not(.collapsed)::after {
+  background-image: none;
+  content: "\2212";
+  color: var(--fx-teal);
+  transform: none;
+}
+
+.friends-accordion .accordion-body {
+  padding: 0 4px 18px;
   color: var(--fx-muted);
-  font-size: 0.92rem;
 }
 
 /* ==========================================================================
-   Emron Staggered 4-Step Process
+   Friends Staggered 4-Step Process
    ========================================================================== */
-.emron-step-col {
+.friends-step-col {
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -1099,15 +1455,15 @@ header .header-logo{
   height: 100%;
 }
 
-.emron-step-badge {
-  width: 48px;
-  height: 48px;
+.friends-step-badge {
+  width: 70px;
+  height: 70px;
   border-radius: 50%;
-  background-color: var(--fx-teal);
+  background: linear-gradient(180deg, #0f5fd5 0%, #011b5b 100%);
   color: var(--fx-white);
   font-family: var(--fx-font-heading);
   font-weight: 700;
-  font-size: 1rem;
+  font-size: 2rem;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -1115,41 +1471,134 @@ header .header-logo{
   flex-shrink: 0;
 }
 
-.emron-step-card {
+.friends-step-card {
+  box-shadow: rgb(3 26 80 / 13%) 0px 3px 8px;
   background-color: var(--fx-light-card);
   border: 1px solid var(--fx-border);
   border-radius: var(--fx-radius-lg);
-  padding: 24px 20px;
+  padding: 30px 20px 25px;
   text-align: center;
   width: 100%;
   flex-grow: 1;
   transition: var(--fx-transition);
 }
 
-.emron-step-card:hover {
+.friends-step-card:hover {
   background-color: var(--fx-white);
   box-shadow: var(--fx-shadow-md);
 }
 
-.emron-step-card h4 {
-  font-size: 1.05rem;
+.friends-step-card h4 {
+  font-size: 18px;
   margin-bottom: 8px;
 }
 
-.emron-step-card p {
-  font-size: 0.88rem;
+.friends-step-card p {
   margin-bottom: 0;
 }
 
 /* ==========================================================================
-   Emron Testimonials Bento Grid
+   Friends Testimonials Continuous Vertical Sliders & Author Avatars
    ========================================================================== */
+.testimonial-marquee-window {
+  height: 440px;
+  overflow: hidden;
+  position: relative;
+  -webkit-mask-image: linear-gradient(to bottom, transparent 0%, #000 8%, #000 92%, transparent 100%);
+  mask-image: linear-gradient(to bottom, #0000001a 0%, #000 8%, #000 92%, #0000001c 100%);
+}
+
+
+.testimonial-track {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.testimonial-marquee-window:hover .testimonial-track {
+  animation-play-state: paused;
+}
+
+.track-up {
+  animation: testimonialScrollUp 18s linear infinite;
+}
+
+.track-down {
+  animation: testimonialScrollDown 18s linear infinite;
+}
+
+@keyframes testimonialScrollUp {
+  0% {
+    transform: translateY(0);
+  }
+
+  100% {
+    transform: translateY(-50%);
+  }
+}
+
+@keyframes testimonialScrollDown {
+  0% {
+    transform: translateY(-50%);
+  }
+
+  100% {
+    transform: translateY(0);
+  }
+}
+
 .testimonial-card {
-  background-color: var(--fx-light-card);
-  border: 1px solid var(--fx-border);
+  background-color: #F6F9FC;
+  border: 1px solid #709fe5;
   border-radius: var(--fx-radius-lg);
   padding: 24px;
-  height: 100%;
+  box-shadow: var(--fx-shadow-sm);
+  transition: var(--fx-transition);
+}
+
+.testimonial-card:hover {
+  background-color: var(--fx-white);
+  border-color: rgba(29, 155, 140, 0.35);
+}
+
+.testimonial-card p {
+  font-size: 15px;
+  line-height: 1.5;
+  margin-bottom: 0;
+}
+
+.testimonial-quote-icon {
+  font-size: 2.5rem;
+  color: rgb(112 159 229);
+  line-height: 1;
+}
+
+.testimonial-author {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding-top: 14px;
+  border-top: 1px solid var(--fx-border);
+}
+
+.testimonial-avatar {
+  width: 44px;
+  height: 44px;
+  padding: 3px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid var(--fx-white);
+  box-shadow: var(--fx-shadow-sm);
+  flex-shrink: 0;
+}
+
+.testimonial-author .author-name {
+  font-family: var(--fx-font-heading);
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 15px;
+  margin-top: 8px;
+  color: var(--fx-navy);
 }
 
 .star-row {
@@ -1164,7 +1613,7 @@ header .header-logo{
   padding: 24px;
   text-align: center;
   height: 100%;
-  box-shadow: var(--fx-shadow-sm);
+  box-shadow: var(--fx-shadow-md);
   display: flex;
   flex-direction: column;
   justify-content: space-between;
@@ -1178,8 +1627,14 @@ header .header-logo{
   margin-bottom: 16px;
 }
 
+@media (max-width: 991.98px) {
+  .testimonial-marquee-window {
+    height: 360px;
+  }
+}
+
 /* ==========================================================================
-   Emron Pricing / Health Packages (Tall Navy Center Card!)
+   Friends Pricing / Health Packages (Tall Navy Center Card!)
    ========================================================================== */
 .package-card {
   background-color: var(--fx-white);
@@ -1270,46 +1725,54 @@ header .header-logo{
 }
 
 /* ==========================================================================
-   Emron Rounded Dark CTA Banner
+   Friends Rounded Dark CTA Banner
    ========================================================================== */
-.emron-cta-box {
+.friends-cta-box {
   position: relative;
   border-radius: var(--fx-radius-lg);
   overflow: hidden;
   background-color: var(--fx-navy-deep);
   background-size: cover;
-  background-position: center right;
+  background-position: center left;
   padding: 56px 48px;
   color: var(--fx-white);
 }
 
-.emron-cta-box::before {
+.friends-cta-box::before {
   content: "";
   position: absolute;
   inset: 0;
-  background: linear-gradient(90deg, rgba(9, 30, 54, 0.94) 0%, rgba(16, 45, 80, 0.78) 55%, rgba(16, 45, 80, 0.35) 100%);
+  background: linear-gradient(90deg, rgba(9, 30, 54, 0.94) 0%, rgb(16 45 80 / 66%) 55%, rgb(16 45 80 / 0%) 100%);
   z-index: 1;
 }
 
-.emron-cta-box .row {
+.friends-cta-box .row {
   position: relative;
   z-index: 2;
 }
 
-.emron-cta-box h2 {
+.friends-cta-box h2 {
   color: var(--fx-white);
   font-size: clamp(1.75rem, 3vw, 2.4rem);
   margin-bottom: 12px;
 }
 
-.emron-cta-box p {
+.friends-cta-box p {
   color: rgba(255, 255, 255, 0.85);
 }
 
+.friends-cta-box h2 {
+  max-width: 800px;
+}
+
+.friends-cta-box p {
+  max-width: 700px;
+}
+
 /* ==========================================================================
-   Emron 3-Card Gallery / Highlights
+   Friends 3-Card Gallery / Highlights
    ========================================================================== */
-.emron-gallery-card {
+.friends-gallery-card {
   background-color: var(--fx-white);
   border-radius: var(--fx-radius-lg);
   overflow: hidden;
@@ -1317,34 +1780,38 @@ header .header-logo{
   box-shadow: var(--fx-shadow-sm);
   height: 100%;
   display: flex;
+  padding: 14px;
   flex-direction: column;
   transition: var(--fx-transition);
 }
 
-.emron-gallery-card:hover {
+.friends-gallery-card:hover {
   transform: translateY(-5px);
   box-shadow: var(--fx-shadow-md);
 }
 
-.emron-gallery-thumb {
+.friends-gallery-thumb {
   position: relative;
-  aspect-ratio: 16 / 10;
+  aspect-ratio: 10 / 10;
   overflow: hidden;
   display: block;
 }
 
-.emron-gallery-thumb img {
+.friends-gallery-thumb img {
   width: 100%;
   height: 100%;
+  padding: 25px 25px 25px;
+  background-color: #f3f7fac7;
   object-fit: cover;
+  border-radius: 11px;
   transition: transform 0.5s ease;
 }
 
-.emron-gallery-card:hover .emron-gallery-thumb img {
+.friends-gallery-card:hover .friends-gallery-thumb img {
   transform: scale(1.06);
 }
 
-.emron-gallery-tag {
+.friends-gallery-tag {
   position: absolute;
   bottom: 12px;
   left: 14px;
@@ -1358,22 +1825,94 @@ header .header-logo{
   box-shadow: var(--fx-shadow-sm);
 }
 
-.emron-gallery-body {
+.friends-gallery-body {
   padding: 22px;
   flex-grow: 1;
   display: flex;
   flex-direction: column;
 }
 
-.emron-gallery-body h4 {
-  font-size: 1.08rem;
+.friends-gallery-body h4 {
+  font-size: 20px;
+  font-weight: 700;
+  color: #011b5b;
   margin-bottom: 8px;
 }
 
-.emron-gallery-body p {
+.friends-gallery-body p {
   font-size: 0.88rem;
   flex-grow: 1;
   margin-bottom: 14px;
+}
+
+.blog-meta-row {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  font-size: 0.78rem;
+  color: var(--fx-muted);
+  margin-bottom: 10px;
+}
+
+.blog-meta-row i {
+  color: var(--fx-teal);
+  margin-right: 4px;
+}
+
+.friends-blog-card h4 a:hover {
+  color: var(--fx-teal) !important;
+}
+
+/* ==========================================================================
+   Accreditations Page Cards (accreditations.php)
+   ========================================================================== */
+.accreditation-card {
+  background-color: var(--fx-white);
+  border: 1px solid var(--fx-border);
+  border-radius: var(--fx-radius-lg);
+  padding: 28px;
+  height: 100%;
+  display: flex;
+  align-items: flex-start;
+  gap: 22px;
+  box-shadow: var(--fx-shadow-sm);
+  transition: var(--fx-transition);
+}
+
+.accreditation-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--fx-shadow-md);
+  border-color: rgba(15, 94, 210, 0.25);
+}
+
+.accreditation-logo-box {
+  width: 115px;
+  height: 115px;
+  border-radius: var(--fx-radius-md);
+  background-color: var(--fx-light);
+  border: 1px solid var(--fx-border);
+  padding: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.accreditation-logo-box img {
+  max-height: 100%;
+  max-width: 100%;
+  object-fit: contain;
+}
+
+.accreditation-content h3 {
+  font-size: 1.2rem;
+  margin-bottom: 8px;
+}
+
+@media (max-width: 575.98px) {
+  .accreditation-card {
+    flex-direction: column;
+  }
 }
 
 /* Gallery Grid (for gallery.html) */
@@ -1453,31 +1992,94 @@ header .header-logo{
 }
 
 .page-hero {
-  background: linear-gradient(135deg, var(--fx-navy-deep) 0%, #164476 100%);
+  background:
+    linear-gradient(135deg, rgba(1, 13, 46, 0.9) 0%, rgba(22, 68, 118, 0.55) 100%),
+    url("https://krsnaadiagnostics.com/wp-content/uploads/2026/07/Best-Diagnostic-Centre-1-2-scaled.jpg") right / cover no-repeat;
+  background-color: var(--fx-navy-deep);
   color: var(--fx-white);
-  padding: 64px 0;
+  padding: 205px 0 85px;
 }
 
 .page-hero h1 {
   color: var(--fx-white);
-  font-size: clamp(1.9rem, 3.4vw, 2.75rem);
+  font-size: clamp(2rem, 3.6vw, 3rem);
   margin-bottom: 10px;
+}
+
+.page-hero-kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--fx-font-heading);
+  font-size: 0.78rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: rgba(255, 255, 255, 0.9);
+  margin-bottom: 10px;
+}
+
+.page-hero-subtitle {
+      display: none;
+  color: rgba(255, 255, 255, 0.84);
+  font-size: 1rem;
+  max-width: 650px;
+  margin-bottom: 22px;
+}
+
+.page-hero .page-breadcrumb {
+      margin-top: 10px;
+  display: inline-flex;
+  align-items: center;
+  background: rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  border-radius: var(--fx-radius-pill);
+  padding: 8px 20px;
+  --bs-breadcrumb-divider: "\203A";
 }
 
 .page-hero .breadcrumb-item,
 .page-hero .breadcrumb-item a {
-  color: rgba(255, 255, 255, 0.8);
-  font-size: 0.9rem;
+  color: rgba(255, 255, 255, 0.86);
+  font-family: var(--fx-font-heading);
+  font-size: 0.86rem;
+  font-weight: 500;
+}
+
+.page-hero .breadcrumb-item a:hover {
+  color: var(--fx-white);
+}
+
+.page-hero .breadcrumb-item+.breadcrumb-item::before {
+  color: rgba(255, 255, 255, 0.65);
+  padding: 3px 10px;
+  font-size: 1rem;
+  line-height: 1;
 }
 
 .page-hero .breadcrumb-item.active {
-  color: var(--fx-teal-bright);
+  color: var(--fx-white);
+  font-weight: 600;
 }
 
 .site-footer {
-  background-color: var(--fx-navy-deep);
+  background-color: #010d2e;
+  background-image:
+    linear-gradient(rgba(1, 13, 46, 0.88), rgba(1, 13, 46, 0.88)),
+    url("https://www.metropolitan-hospital.gr/images/slide-ypiresies/aksoniki_tomografia_box.jpg");
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
   color: rgba(255, 255, 255, 0.78);
   padding: 72px 0 32px;
+}
+
+.site-footer p {
+  max-width: 300px;
+  color: #fffa;
+  font-size: 15.5px;
 }
 
 .site-footer h5 {
@@ -1487,9 +2089,10 @@ header .header-logo{
 }
 
 .footer-links {
-  list-style: none;
+  list-style: circle;
   padding: 0;
   margin: 0;
+  padding-left: 20px;
 }
 
 .footer-links li {
@@ -1498,7 +2101,7 @@ header .header-logo{
 
 .footer-links a {
   color: rgba(255, 255, 255, 0.76);
-  font-size: 0.9rem;
+  font-size: 15.5px;
 }
 
 .footer-links a:hover {
@@ -1586,7 +2189,7 @@ header .header-logo{
     padding: 64px 0;
   }
 
-  .emron-hero {
+  .friends-hero {
     min-height: auto;
     padding: 56px 0;
   }
@@ -1596,13 +2199,20 @@ header .header-logo{
     margin-top: 28px;
   }
 
-  .emron-cta-box {
+  .friends-cta-box {
     padding: 36px 24px;
   }
 
   .gallery-grid {
     grid-template-columns: repeat(2, 1fr);
   }
+  .page-hero {
+    background: linear-gradient(135deg, rgba(1, 13, 46, 0.9) 0%, rgba(22, 68, 118, 0.55) 100%), url(https://krsnaadiagnostics.com/wp-content/uploads/2026/07/Best-Diagnostic-Centre-1-2-scaled.jpg) left / cover no-repeat;
+    padding: 150px 0 70px;
+}
+.page-hero-subtitle {
+    display: none;
+}
 }
 
 @media (max-width: 575.98px) {
@@ -1614,9 +2224,149 @@ header .header-logo{
     padding: 24px;
   }
 }
+
 @media (min-width: 1200px) {
-    .navbar-expand-xl .navbar-nav .nav-link {
-        padding-right: none;
-        padding-left: none;
-    }
+  .navbar-expand-xl .navbar-nav .nav-link {
+    padding-right: none;
+    padding-left: none;
+  }
+}
+
+/* ==========================================================================
+   Service Detail Page & Sticky Related Services Sidebar (x-ray.php)
+   ========================================================================== */
+.service-offer-item {
+  margin-bottom: 18px;
+}
+
+.service-offer-item h4 {
+    font-size: 1.3rem;
+    font-weight: 600;
+    color: #011a5b;
+    margin-bottom: 4px;
+}
+
+.service-offer-item p {
+  font-size: 0.94rem;
+  margin-bottom: 0;
+}
+
+.service-info-box {
+  border-radius: var(--fx-radius-md);
+  padding: 24px;
+  border: 1px solid var(--fx-border);
+}
+.service-info-box h4 {
+  font-weight: 700;
+}
+
+.service-info-box.tint-neutral {
+  background-color: #F5F7FA;
+}
+
+.service-info-box.tint-mint {
+  background-color: #EAF5F2;
+  border-color: rgba(29, 155, 140, 0.2);
+}
+
+.service-bullet-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.service-bullet-list li {
+  position: relative;
+  padding-left: 18px;
+  color: var(--fx-muted);
+  margin-bottom: 8px;
+}
+
+.service-bullet-list li:last-child {
+  margin-bottom: 0;
+}
+
+.service-bullet-list li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 9px;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background-color: var(--fx-teal);
+}
+
+.related-services-sidebar {
+  position: sticky;
+  top: 96px;
+  overflow-y: auto;
+  background-color: #F5F7FA;
+  border: 1px solid var(--fx-border);
+  border-radius: var(--fx-radius-lg);
+  padding: 22px 18px;
+}
+
+.related-services-title {
+  font-size: 1.2rem;
+  text-align: center;
+  color: var(--fx-navy);
+  margin-bottom: 16px;
+}
+
+.related-services-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.related-service-card {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  background-color: var(--fx-white);
+  border: 1px solid var(--fx-border);
+  border-radius: var(--fx-radius-md);
+  padding: 14px 18px;
+  text-decoration: none;
+  box-shadow: var(--fx-shadow-sm);
+  transition: var(--fx-transition);
+}
+
+.related-service-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--fx-teal);
+  box-shadow: var(--fx-shadow-md);
+}
+
+.related-service-card.is-featured {
+  background-color: var(--fx-teal);
+  border-color: var(--fx-teal);
+}
+
+.related-service-icon {
+  width: 44px;
+  height: 44px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--fx-teal);
+  flex-shrink: 0;
+}
+
+.related-service-icon svg {
+  width: 38px;
+  height: 38px;
+}
+
+.related-service-name {
+  font-size: 1.02rem;
+  font-weight: 700;
+  color: var(--fx-navy);
+  margin: 0;
+}
+
+.related-service-card.is-featured .related-service-icon,
+.related-service-card.is-featured .related-service-name {
+  color: var(--fx-white);
 }
