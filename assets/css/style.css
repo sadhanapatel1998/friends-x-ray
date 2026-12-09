@@ -2457,3 +2457,6 @@ header .header-logo {
 .ff-unset{
 font-family: unset !important;
 }
+#blog .service-read-more:hover {
+  color: var(--fx-teal);
+}
