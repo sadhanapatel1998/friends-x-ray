@@ -49,7 +49,7 @@
         <h5>Quick Actions</h5>
         <p class="small mb-3">Yadav Market, WZ 2, Road No. 43, Shakurpur Village, New Delhi – 110034</p>
         <div class="d-grid gap-2">
-          <a href="tel:+919810533520" class="btn-fx btn-fx-white w-100">+91 98105 33520</a>
+          <a href="tel:+919810533520" class="btn-fx btn-fx-white w-100 ff-unset">+91 98105 33520</a>
           <a href="contact.php" class="btn-fx btn-fx-teal w-100">Book Appointment</a>
         </div>
       </div>
